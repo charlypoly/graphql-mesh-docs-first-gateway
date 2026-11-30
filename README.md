@@ -1,81 +1,75 @@
-# GraphQL Mesh Services examples
+# GraphQL Mesh first-gateway examples (Mesh v2)
+
+Companion services and Mesh Compose + Hive Gateway configs for the Mesh v2
+[First Gateway](https://pr-9854.graphql-mesh-ai3.pages.dev/v2/examples/first-gateway)
+walkthrough (Books REST, Authors gRPC, Stores GraphQL).
+
+Docs (draft preview): https://pr-9854.graphql-mesh-ai3.pages.dev/v2/examples/first-gateway
+
+Path once `/v2` ships: `/v2/examples/first-gateway`
 
 ## Setup
 
-```
+```sh
 yarn install
 ```
 
 ### Build all APIs
 
+```sh
+yarn workspaces run build
 ```
-yarn workspaces run foreach build
-```
-
-<p>&nbsp;</p>
 
 ## Examples
 
-### Start the single source (Books Gateway) Mesh Gateway
+Each Mesh package uses `mesh.config.ts` (`composeConfig` + `gatewayConfig`),
+`mesh-compose -o supergraph.graphql`, then `hive-gateway supergraph`.
 
-```
+`postinstall` patches `@omnigraph/protobuf` so it works with the current
+stable `@graphql-mesh/utils` (TransportDirective export + `ctx.log`/`ctx.logger`).
+Remove that script once a matching utils release is on npm.
+
+### Single source (Books OpenAPI)
+
+```sh
 yarn run start-single-source
 ```
 
-More information on https://graphql-mesh.com/docs/getting-started/your-first-mesh-gateway.
+Gateway: http://localhost:4000
 
+### Single source without an API definition (JSON Schema sample)
 
-<p>&nbsp;</p>
-
-
-### Start the single source (Books API without definition) Mesh Gateway
-
-```
+```sh
 yarn run start-single-source-no-source-definition
 ```
 
-More information on https://graphql-mesh.com/docs/getting-started/sources-with-no-definition
+### Multiple sources (Books + Authors + Stores)
 
-
-<p>&nbsp;</p>
-
-### Start the multiple sources Mesh Gateway
-
-```
+```sh
 yarn run start-multiple-sources
 ```
 
-More information on https://graphql-mesh.com/docs/getting-started/combine-many-sources.
+### Multiple sources with programmatic resolvers
 
-<p>&nbsp;</p>
-
-### Start the multiple sources Mesh Gateway (with programmatic resolvers)
-
-```
+```sh
 yarn run start-multiple-sources-prog-resolvers
 ```
 
-More information on https://graphql-mesh.com/docs/guides/extending-unified-schema#extending-the-unified-schema.
-
-
-<p>&nbsp;</p>
-
-----
-
-<p>&nbsp;</p>
-
 ## Services
 
-### Books API (OpenAPI)
+### Books API (OpenAPI / REST) - port 3002
+
 - `GET /books`
 - `GET /books/:id`
-- `GET /books/categories`
+- `GET /categories`
+- `GET /openapi.json`
 
+### Authors API (gRPC) - port 3003
 
-### Authors API (gRPC)
 - `GetAuthor`
 - `ListAuthors`
 
-### Stores (GraphQL)
+### Stores (GraphQL) - port 3004
+
 - `stores` Query
 - `bookSells(storeId: ID!)` Query
