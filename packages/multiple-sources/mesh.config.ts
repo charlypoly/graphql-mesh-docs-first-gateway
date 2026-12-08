@@ -54,34 +54,31 @@ export const composeConfig = defineComposeConfig({
     },
   ],
   additionalTypeDefs: /* GraphQL */ `
+    extend schema @link(url: "https://specs.graphql-mesh.dev/core/v0.1", import: ["@resolveTo"])
+
     extend type Store {
       bookSells: [Sells!]!
-        @resolveTo(
-          sourceName: "Stores"
-          sourceTypeName: "Query"
-          sourceFieldName: "bookSells"
-          requiredSelectionSet: "{ id }"
-          sourceArgs: { storeId: "{root.id}" }
-        )
+        @resolveTo(subgraph: "Stores", coordinate: "Query.bookSells", args: "storeId: $this.id")
     }
+
     extend type Sells {
       book: Book
         @resolveTo(
-          sourceName: "Books"
-          sourceTypeName: "Query"
-          sourceFieldName: "AppController_book"
-          requiredSelectionSet: "{ bookId }"
-          sourceArgs: { id: "{root.bookId}" }
+          subgraph: "Books"
+          coordinate: "Query.AppController_book"
+          args: "id: $this.bookId"
+          sourceSelectionSet: "{ id title authorId }"
         )
     }
+
     extend type Book {
       author: authors__v1__Author
         @resolveTo(
-          sourceName: "Authors"
-          sourceTypeName: "Query"
-          sourceFieldName: "authors_v1_AuthorsService_GetAuthor"
-          requiredSelectionSet: "{ authorId }"
-          sourceArgs: { input: { id: "{root.authorId}" } }
+          subgraph: "Authors"
+          coordinate: "Query.authors_v1_AuthorsService_GetAuthor"
+          args: """
+          input: { id: $this.authorId }
+          """
         )
     }
   `,
