@@ -1,4 +1,3 @@
-import { defineConfig as defineGatewayConfig } from '@graphql-hive/gateway';
 import {
   createFilterTransform,
   createRenameTransform,
@@ -49,10 +48,4 @@ export const composeConfig = defineComposeConfig({
       ],
     },
   ],
-});
-
-export const gatewayConfig = defineGatewayConfig({
-  transports: {
-    rest: import('@graphql-mesh/transport-rest'),
-  },
 });

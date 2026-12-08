@@ -65,10 +65,5 @@ export const composeConfig = defineComposeConfig({
 });
 
 export const gatewayConfig = defineGatewayConfig({
-  transports: {
-    rest: import('@graphql-mesh/transport-rest'),
-    http: import('@graphql-mesh/transport-http'),
-    protobuf: import('@graphql-mesh/transport-protobuf'),
-  },
   additionalResolvers: resolvers,
 });

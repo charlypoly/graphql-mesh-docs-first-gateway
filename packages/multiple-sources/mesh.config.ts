@@ -1,5 +1,4 @@
 import type { GraphQLSchema } from 'graphql';
-import { defineConfig as defineGatewayConfig } from '@graphql-hive/gateway';
 import {
   defineConfig as defineComposeConfig,
   loadGraphQLHTTPSubgraph,
@@ -86,14 +85,4 @@ export const composeConfig = defineComposeConfig({
         )
     }
   `,
-});
-
-export const gatewayConfig = defineGatewayConfig({
-  transports: {
-    // OpenAPI (stable loaders still emit @httpOperation / kind: rest)
-    rest: import('@graphql-mesh/transport-rest'),
-    // GraphQL HTTP subgraphs (Stores)
-    http: import('@graphql-mesh/transport-http'),
-    protobuf: import('@graphql-mesh/transport-protobuf'),
-  },
 });

@@ -22,12 +22,10 @@ yarn workspaces run build
 
 ## Examples
 
-Each Mesh package uses `mesh.config.ts` (`composeConfig` + `gatewayConfig`),
+Each Mesh package uses `mesh.config.ts` (`composeConfig`, plus `gatewayConfig` when needed),
 `mesh-compose -o supergraph.graphql`, then `hive-gateway supergraph`.
 
-`postinstall` patches `@omnigraph/protobuf` so it works with the current
-stable `@graphql-mesh/utils` (TransportDirective export + `ctx.log`/`ctx.logger`).
-Remove that script once a matching utils release is on npm.
+Hive Gateway CLI auto-loads installed `@graphql-mesh/transport-*` packages (Connect, protobuf, HTTP).
 
 ### Single source (Books OpenAPI)
 

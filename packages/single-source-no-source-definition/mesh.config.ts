@@ -1,5 +1,4 @@
 import { OperationTypeNode } from 'graphql';
-import { defineConfig as defineGatewayConfig } from '@graphql-hive/gateway';
 import { defineConfig as defineComposeConfig } from '@graphql-mesh/compose-cli';
 import { loadJSONSchemaSubgraph } from '@omnigraph/json-schema';
 
@@ -21,10 +20,4 @@ export const composeConfig = defineComposeConfig({
       }),
     },
   ],
-});
-
-export const gatewayConfig = defineGatewayConfig({
-  transports: {
-    rest: import('@graphql-mesh/transport-rest'),
-  },
 });
