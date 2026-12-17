@@ -44,8 +44,6 @@ async function startServer() {
         reject(error);
         return;
       }
-      server.start();
-
       console.log('Authors Server started, listening: 0.0.0.0:' + port);
       resolve(server);
     });
