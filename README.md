@@ -1,4 +1,23 @@
-# GraphQL Mesh first-gateway examples (Mesh v2)
+<p align="center">
+  <a href="https://graphql-mesh.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./website/public/logo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./website/public/logo.svg" />
+      <img alt="GraphQL Mesh" src="./website/public/logo.svg" height="72" />
+    </picture>
+  </a>
+</p>
+
+<div align="center">
+  <h6>Federate any API into a GraphQL Supergraph</h6>
+  <a href="https://graphql-mesh.dev/v2"><b>Go to documentation</b></a>
+  ·
+  <a href="https://specs.graphql-mesh.dev"><b>Mesh specs</b></a>
+</div>
+
+<br />
+
+# GraphQL Mesh First Gateway
 
 Companion services and Mesh Compose + Hive Gateway configs for the Mesh v2
 [First Gateway](https://graphql-mesh.dev/v2/examples/first-gateway)
