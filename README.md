@@ -1,12 +1,10 @@
 # GraphQL Mesh first-gateway examples (Mesh v2)
 
 Companion services and Mesh Compose + Hive Gateway configs for the Mesh v2
-[First Gateway](https://pr-9854.graphql-mesh-ai3.pages.dev/v2/examples/first-gateway)
+[First Gateway](https://graphql-mesh.dev/v2/examples/first-gateway)
 walkthrough (Books REST, Authors gRPC, Stores GraphQL).
 
-Docs (draft preview): https://pr-9854.graphql-mesh-ai3.pages.dev/v2/examples/first-gateway
-
-Path once `/v2` ships: `/v2/examples/first-gateway`
+Docs: https://graphql-mesh.dev/v2/examples/first-gateway
 
 ## Setup
 
