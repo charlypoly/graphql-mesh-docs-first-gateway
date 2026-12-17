@@ -674,7 +674,7 @@
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.12.tgz#afefe785949f16ac4cdd1e695935a321572dd56a"
   integrity sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==
 
-"@graphql-hive/core@0.25.0":
+"@graphql-hive/core@0.25.0", "@graphql-hive/core@^0.25.0":
   version "0.25.0"
   resolved "https://registry.yarnpkg.com/@graphql-hive/core/-/core-0.25.0.tgz#e3a3df675a11273f50add6f3f320b3762147f402"
   integrity sha512-sQ+b9VriGtujI+V6vbWuH0ST+BZCDkwMHpykmHeaGCTzZUfb8ySTSet6yWhY0LY+TJPPA+mpwyis32GsJS+2iA==
@@ -683,22 +683,6 @@
     "@graphql-hive/signal" "^3.0.0"
     "@graphql-tools/utils" "^13.2.2"
     "@whatwg-node/fetch" "^0.10.13"
-    async-retry "^1.3.3"
-    events "^3.3.0"
-    js-md5 "0.8.3"
-    lodash.sortby "^4.7.0"
-    tiny-lru "^11.4.7"
-    tslib "^2.8.1"
-
-"@graphql-hive/core@^0.25.0":
-  version "0.25.1"
-  resolved "https://registry.yarnpkg.com/@graphql-hive/core/-/core-0.25.1.tgz#c21561e5f98dcd62312bcc76bb3b3f1adf543d64"
-  integrity sha512-HbYFuEceXuYxl7grTNjYvvcRM+gOrHI2+lP1EI0fczAq4mk6ofbpGRpnqqqXfbq/6zFOyOaeAvbZSyb5y4nZNQ==
-  dependencies:
-    "@graphql-hive/logger" "^1.1.1"
-    "@graphql-hive/signal" "^3.0.0"
-    "@graphql-tools/utils" "^13.2.3"
-    "@whatwg-node/fetch" "^0.12.1"
     async-retry "^1.3.3"
     events "^3.3.0"
     js-md5 "0.8.3"
@@ -1860,7 +1844,7 @@
     "@grpc/proto-loader" "^0.8.0"
     "@js-sdsl/ordered-map" "^4.4.2"
 
-"@grpc/proto-loader@0.7.8":
+"@grpc/proto-loader@0.7.8", "@grpc/proto-loader@^0.7.8":
   version "0.7.8"
   resolved "https://registry.yarnpkg.com/@grpc/proto-loader/-/proto-loader-0.7.8.tgz#c050bbeae5f000a1919507f195a1b094e218036e"
   integrity sha512-GU12e2c8dmdXb7XUlOgYWZ2o2i+z9/VeACkxTA/zzAe2IjclC5PnVL0lpgjhrqfpDYHzM8B1TF6pqWegMYAzlA==
@@ -1881,16 +1865,6 @@
     long "^4.0.0"
     protobufjs "^6.11.3"
     yargs "^16.2.0"
-
-"@grpc/proto-loader@^0.7.8":
-  version "0.7.15"
-  resolved "https://registry.yarnpkg.com/@grpc/proto-loader/-/proto-loader-0.7.15.tgz#4cdfbf35a35461fc843abe8b9e2c0770b5095e60"
-  integrity sha512-tMXdRCfYVixjuFK+Hk0Q1s38gV9zDiDJfWL3h1rv4Qc39oILCu1TRTDt7+fGUI8K4G1Fj125Hx/ru3azECWTyQ==
-  dependencies:
-    lodash.camelcase "^4.3.0"
-    long "^5.0.0"
-    protobufjs "^7.2.5"
-    yargs "^17.7.2"
 
 "@grpc/proto-loader@^0.8.0", "@grpc/proto-loader@^0.8.1":
   version "0.8.1"
@@ -2125,15 +2099,10 @@
     "@opentelemetry/core" "3.1.1"
     yaml "^2.8.3"
 
-"@opentelemetry/context-async-hooks@3.1.1":
+"@opentelemetry/context-async-hooks@3.1.1", "@opentelemetry/context-async-hooks@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/context-async-hooks/-/context-async-hooks-3.1.1.tgz#ae99fb3b5866c3ad9668144f019b6ca9f4ba6503"
   integrity sha512-xOosgbes1+6bHPhVnYCd3EihFN8MpafEQwzmxeZ2zKXwWwV4F4780Pb097E326RZjCHTvUkwOYnXOALTfRfHVg==
-
-"@opentelemetry/context-async-hooks@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/context-async-hooks/-/context-async-hooks-3.1.2.tgz#818a27b5f3ada6fcbd1dae9fc170a650f8236ab6"
-  integrity sha512-2TDXgwntFgi+A3/7eu7IBhBuxtyFSKiId+piSBGv6+MYxx1qMMYRslf2iwl8CiT0hOHnzo8XU9WeDI4xOxkgeg==
 
 "@opentelemetry/context-zone-peer-dep@3.1.2":
   version "3.1.2"
@@ -2256,22 +2225,13 @@
     "@opentelemetry/otlp-transformer" "0.301.2"
     "@opentelemetry/sdk-trace" "3.1.1"
 
-"@opentelemetry/exporter-zipkin@3.1.1":
+"@opentelemetry/exporter-zipkin@3.1.1", "@opentelemetry/exporter-zipkin@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/exporter-zipkin/-/exporter-zipkin-3.1.1.tgz#b0449a63ecb6d8a54f8a55917cba0056b3d63ef8"
   integrity sha512-Y0lKFdA3gTh0lA9W+J7AKRvcKnLFfxv4z73WHZNc/LcqwL8XhgGvu0ML/ogN1VvKXNmIB95ipXbI66D3JTKcgQ==
   dependencies:
     "@opentelemetry/core" "3.1.1"
     "@opentelemetry/sdk-trace" "3.1.1"
-    "@opentelemetry/semantic-conventions" "^1.29.0"
-
-"@opentelemetry/exporter-zipkin@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/exporter-zipkin/-/exporter-zipkin-3.1.2.tgz#acd3cfb862c03df91970308e2ff99e0ce5f618ef"
-  integrity sha512-9onISOIb37HaqqbuiUSxH6X4uq82k7L9iY0jmEQQxtVpVjkbDvfa86VtqavdaKUPkY/aii/CUKcqDpHeAObLJQ==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
-    "@opentelemetry/sdk-trace" "3.1.2"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
 "@opentelemetry/instrumentation-amqplib@^0.72.0":
@@ -2661,19 +2621,12 @@
   resolved "https://registry.yarnpkg.com/@opentelemetry/propagator-aws-xray/-/propagator-aws-xray-3.0.0.tgz#7c6415f196e1dad820d0fe58b0cd9ceb2fd0424b"
   integrity sha512-5RHIXJFFPsX2e5Z2lUjcsCOkouW08PuFb9Vfg5l22E0PZ01tapU11wH/gb8RCGckjlvgoc+HrWmYtu/VqI2kAQ==
 
-"@opentelemetry/propagator-b3@3.1.1":
+"@opentelemetry/propagator-b3@3.1.1", "@opentelemetry/propagator-b3@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/propagator-b3/-/propagator-b3-3.1.1.tgz#b1c980088c8d34321f51416381e035cbc078b5ad"
   integrity sha512-UVP+W4yVKP96A8qj90h69Ydp5J21uPABOaYmPLmmhBGrhJksBfZ+gXsHyMEQxsY6PIikaHuoneEpuhe6KAY8QQ==
   dependencies:
     "@opentelemetry/core" "3.1.1"
-
-"@opentelemetry/propagator-b3@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/propagator-b3/-/propagator-b3-3.1.2.tgz#0a22cede5566b71294849ed936a1883cbd733f10"
-  integrity sha512-+D3cxLi3SiBc3PokZ+qiZxW6WI3wm4/UjQRpELmyNmjER4jvtIDO1zsR3mHFRkyC8WuYrpWquYI5mpyRq4/fTw==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
 
 "@opentelemetry/redis-common@^0.39.0":
   version "0.39.0"
@@ -2746,7 +2699,7 @@
   dependencies:
     "@opentelemetry/sdk-trace" "3.1.1"
 
-"@opentelemetry/sdk-logs@3.1.1":
+"@opentelemetry/sdk-logs@3.1.1", "@opentelemetry/sdk-logs@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-logs/-/sdk-logs-3.1.1.tgz#ebd028f718e73b013710686e23e98c506a91a6bf"
   integrity sha512-Z2V826tjNXRaCP7EtaJGzNuk16o8rq8OWnYBS60tfCkGyUv3Eugrz3GIj7AiXb5MAyeeOR2PJ9EC8WjeGeAgbg==
@@ -2755,30 +2708,13 @@
     "@opentelemetry/resources" "3.1.1"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
-"@opentelemetry/sdk-logs@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-logs/-/sdk-logs-3.1.2.tgz#b160122f9a0188ea72eff8220ec6b2a5d9ac51b1"
-  integrity sha512-7v4vYf/zjc/FH42IhkDoc+cEkAGkkH+40TqOwPoA7zmWxYHFTXe4ForjdiI4jHT84SKoeIOhHLOh2HRVMhs2Ug==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
-    "@opentelemetry/resources" "3.1.2"
-    "@opentelemetry/semantic-conventions" "^1.29.0"
-
-"@opentelemetry/sdk-metrics@3.1.1":
+"@opentelemetry/sdk-metrics@3.1.1", "@opentelemetry/sdk-metrics@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-metrics/-/sdk-metrics-3.1.1.tgz#7e0dbcd2b9c69298370216cf8c14328cf1e032f9"
   integrity sha512-QBDkERTMERMxwtH7hHbE6esoo+5Tdb79MtF9lMh1EIFlij39prkSEWlfSD2flUGGv15b0GQ1X2jj/JqG9gQBTw==
   dependencies:
     "@opentelemetry/core" "3.1.1"
     "@opentelemetry/resources" "3.1.1"
-
-"@opentelemetry/sdk-metrics@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-metrics/-/sdk-metrics-3.1.2.tgz#df1d5c9af1869f4e421327726e16101276df652b"
-  integrity sha512-YtvERiB1MNAU3KXe0f5MEW1ShaVZz4avY8ugM0Tp2BQQ1H1MCMLy4cPmCig48mCsArrsxDxKkASZAw+vTHkGxQ==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
-    "@opentelemetry/resources" "3.1.2"
 
 "@opentelemetry/sdk-node@^0.301.0", "@opentelemetry/sdk-node@^0.301.2":
   version "0.301.2"
@@ -2818,7 +2754,7 @@
     "@opentelemetry/resources" "3.1.1"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
-"@opentelemetry/sdk-trace@3.1.2", "@opentelemetry/sdk-trace@^3.1.1":
+"@opentelemetry/sdk-trace@^3.1.1":
   version "3.1.2"
   resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-trace/-/sdk-trace-3.1.2.tgz#d74675be7018c92cd56fac56728bdb705daffa83"
   integrity sha512-zRZ9ECT3aZnBlVW9cuvnHJzs1Vl6nMT3PeeJLzRapCrOJ/Y/MPkkSV0FYu/P3mXSmtf8MSWTxUiwLPppCiJscg==
@@ -3717,16 +3653,7 @@
   dependencies:
     "@types/pg" "*"
 
-"@types/pg@*":
-  version "8.23.1"
-  resolved "https://registry.yarnpkg.com/@types/pg/-/pg-8.23.1.tgz#7e712ce02cf44ad100862127f10f52e9c6b9d227"
-  integrity sha512-fKVHpikPdg4GKks3JuLEhvwSyvwzF23hnabPy6DD8ljVbC7+6J5dQzdv4arV6jqq57djnMgs1HKBxX4P8aBI3A==
-  dependencies:
-    "@types/node" "*"
-    pg-protocol "*"
-    pg-types "^2.2.0"
-
-"@types/pg@8.15.6":
+"@types/pg@*", "@types/pg@8.15.6":
   version "8.15.6"
   resolved "https://registry.yarnpkg.com/@types/pg/-/pg-8.15.6.tgz#4df7590b9ac557cbe5479e0074ec1540cbddad9b"
   integrity sha512-NoaMtzhxOrubeL/7UZuNTrejB4MPAJ0RpxZqXQf2qXuVlTPuG6Y8p4u9dKRaue4yjmC7ZhzVO2/Yyyn25znrPQ==
@@ -4714,12 +4641,7 @@ google-logging-utils@1.1.3:
   resolved "https://registry.yarnpkg.com/google-logging-utils/-/google-logging-utils-1.1.3.tgz#17b71f1f95d266d2ddd356b8f00178433f041b17"
   integrity sha512-eAmLkjDjAFCVXg7A1unxHsLf961m6y17QFqXqAXGj/gVkKFrEICfStRfwUlGNfeCEjNRa32JEWOUTlYXPyyKvA==
 
-google-protobuf@3.21.2:
-  version "3.21.2"
-  resolved "https://registry.yarnpkg.com/google-protobuf/-/google-protobuf-3.21.2.tgz#4580a2bea8bbb291ee579d1fefb14d6fa3070ea4"
-  integrity sha512-3MSOYFO5U9mPGikIYCzK0SaThypfGgS6bHqrUGXG3DPHCrb+txNqeEcns1W0lkGfk0rCyNXm7xB9rMxnCiZOoA==
-
-google-protobuf@^3.12.2, google-protobuf@^3.15.1:
+google-protobuf@3.21.4, google-protobuf@^3.12.2, google-protobuf@^3.15.1:
   version "3.21.4"
   resolved "https://registry.yarnpkg.com/google-protobuf/-/google-protobuf-3.21.4.tgz#2f933e8b6e5e9f8edde66b7be0024b68f77da6c9"
   integrity sha512-MnG7N936zcKTco4Jd2PX2U96Kf9PxygAPKBug+74LHzmHXmceN16MmRcdgZv+DGef/S9YvQAfRsNCn4cjf9yyQ==
@@ -5612,7 +5534,7 @@ protobufjs@^6.11.3:
     "@types/node" ">=13.7.0"
     long "^4.0.0"
 
-protobufjs@^7.2.4, protobufjs@^7.2.5, protobufjs@^7.5.5:
+protobufjs@^7.2.4, protobufjs@^7.5.5:
   version "7.6.6"
   resolved "https://registry.yarnpkg.com/protobufjs/-/protobufjs-7.6.6.tgz#7a3923e8e32b0ee2ff689f8eed6e455c090ac67e"
   integrity sha512-dYDWdjSl5RNb7SgPxGQcRU+GtvP7s2fpkrY0r432PcOIaZ0/rBcxEZnQN67iJhFuQiVw754JDoPruPCNdGsbjg==
