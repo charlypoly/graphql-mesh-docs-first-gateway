@@ -1,29 +1,18 @@
 <p align="center">
   <a href="https://graphql-mesh.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./website/public/logo-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./website/public/logo.svg" />
-      <img alt="GraphQL Mesh" src="./website/public/logo.svg" height="72" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://graphql-mesh.dev/logo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://graphql-mesh.dev/public/logo.svg" />
+      <img alt="GraphQL Mesh" src="https://graphql-mesh.dev/logo.svg" height="72" />
     </picture>
   </a>
 </p>
 
 <div align="center">
-  <h6>Federate any API into a GraphQL Supergraph</h6>
-  <a href="https://graphql-mesh.dev/v2"><b>Go to documentation</b></a>
-  ·
-  <a href="https://specs.graphql-mesh.dev"><b>Mesh specs</b></a>
+  <h5>First Gateway Example</h5>
+  <h6>Companion services (Books REST, Authors gRPC, Stores GraphQL) and GraphQL Mesh + Hive Gateway setup</h6>
+  <a href="https://graphql-mesh.dev/v2/examples/first-gateway"><b>Go to the tutorial</b></a>
 </div>
-
-<br />
-
-# GraphQL Mesh First Gateway
-
-Companion services and Mesh Compose + Hive Gateway configs for the Mesh v2
-[First Gateway](https://graphql-mesh.dev/v2/examples/first-gateway)
-walkthrough (Books REST, Authors gRPC, Stores GraphQL).
-
-Docs: https://graphql-mesh.dev/v2/examples/first-gateway
 
 ## Setup
 
