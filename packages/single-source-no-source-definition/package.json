@@ -5,18 +5,16 @@
   "author": "Charly POLY",
   "license": "MIT",
   "scripts": {
-    "start": "mesh dev",
+    "compose": "mesh-compose -o supergraph.graphql",
+    "start": "mesh-compose -o supergraph.graphql && hive-gateway supergraph",
     "build": "echo \"noop\";"
   },
   "dependencies": {
-    "@graphql-mesh/cli": "^0.87.2",
-    "@graphql-mesh/cross-helpers": "^0.4.0",
-    "@graphql-mesh/json-schema": "^0.95.0",
-    "@graphql-mesh/store": "^0.95.0",
-    "@graphql-mesh/types": "^0.95.0",
-    "@graphql-mesh/utils": "^0.95.0",
-    "@graphql-tools/utils": "^10.0.4",
-    "graphql": "^16.7.1",
+    "@graphql-hive/gateway": "^3.0.1",
+    "@graphql-mesh/compose-cli": "^2.0.0",
+    "@graphql-mesh/transport-connect": "^0.13.2",
+    "@omnigraph/json-schema": "^0.113.0",
+    "graphql": "^16.9.0",
     "tslib": "^2.6.1"
   }
 }

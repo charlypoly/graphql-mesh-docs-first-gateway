@@ -13,10 +13,19 @@
   "scripts": {
     "start-single-source": "concurrently --kill-others \"yarn workspace books-service start\" \"yarn workspace mesh-single-source start\"",
     "start-single-source-no-source-definition": "concurrently --kill-others \"yarn workspace books-service start\" \"yarn workspace single-source-no-source-definition start\"",
-    "start-multiple-sources": "concurrently --kill-others \"yarn workspace authors-service start\" \"yarn workspace stores-service start\"  \"yarn workspace books-service start\"  \"yarn workspace mesh-multiple-sources start\"",
-    "start-multiple-sources-prog-resolvers": "concurrently --kill-others \"yarn workspace authors-service start\" \"yarn workspace stores-service start\"  \"yarn workspace books-service start\"  \"yarn workspace multiple-sources-prog-resolvers start\""
+    "start-multiple-sources": "concurrently --kill-others \"yarn workspace authors-service start\" \"yarn workspace stores-service start\" \"yarn workspace books-service start\" \"yarn workspace mesh-multiple-sources start\"",
+    "start-multiple-sources-prog-resolvers": "concurrently --kill-others \"yarn workspace authors-service start\" \"yarn workspace stores-service start\" \"yarn workspace books-service start\" \"yarn workspace multiple-sources-prog-resolvers start\""
   },
   "dependencies": {
     "concurrently": "^8.2.0"
+  },
+  "resolutions": {
+    "@graphql-mesh/utils": "0.108.1",
+    "@graphql-mesh/types": "0.108.0",
+    "@graphql-mesh/fusion-runtime": "3.0.2",
+    "@graphql-mesh/cache-inmemory-lru": "0.12.0",
+    "@graphql-mesh/cache-localforage": "0.109.0",
+    "@graphql-mesh/cache-redis": "0.109.0",
+    "@graphql-mesh/cache-cfw-kv": "0.109.0"
   }
 }
