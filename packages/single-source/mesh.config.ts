@@ -1,5 +1,6 @@
 import {
   createFilterTransform,
+  createPruneTransform,
   createRenameTransform,
   defineConfig as defineComposeConfig,
 } from '@graphql-mesh/compose-cli';
@@ -14,37 +15,21 @@ export const composeConfig = defineComposeConfig({
       }),
       transforms: [
         createRenameTransform({
-          renames: [
-            {
-              from: {
-                type: 'Query',
-                field: 'AppController_(.*)',
-              },
-              to: {
-                type: 'Query',
-                field: '$1',
-              },
-              useRegExpForFields: true,
-            },
-          ],
+          fieldRenamer: ({ typeName, fieldName }) => {
+            if (typeName !== 'Query') {
+              return fieldName;
+            }
+            const name = fieldName.startsWith('AppController_')
+              ? fieldName.slice('AppController_'.length)
+              : fieldName;
+            return name === 'categories' ? 'booksCategories' : name;
+          },
         }),
         createFilterTransform({
-          filters: ['Query.!book'],
+          rootFieldFilter: (typeName, fieldName) =>
+            !(typeName === 'Query' && fieldName === 'book'),
         }),
-        createRenameTransform({
-          renames: [
-            {
-              from: {
-                type: 'Query',
-                field: 'categories',
-              },
-              to: {
-                type: 'Query',
-                field: 'booksCategories',
-              },
-            },
-          ],
-        }),
+        createPruneTransform(),
       ],
     },
   ],

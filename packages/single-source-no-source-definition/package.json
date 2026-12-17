@@ -10,10 +10,10 @@
     "build": "echo \"noop\";"
   },
   "dependencies": {
-    "@graphql-hive/gateway": "^3.0.1",
+    "@graphql-hive/gateway": "^3.2.0",
     "@graphql-mesh/compose-cli": "^2.0.0",
-    "@graphql-mesh/transport-connect": "^0.13.2",
-    "@omnigraph/json-schema": "^0.113.0",
+    "@graphql-mesh/transport-connect": "^0.14.1",
+    "@omnigraph/json-schema": "^0.114.2",
     "graphql": "^16.9.0",
     "tslib": "^2.6.1"
   }

@@ -1,29 +1,22 @@
 import type { GraphQLSchema } from 'graphql';
 import {
+  addInaccessibleDirective,
   defineConfig as defineComposeConfig,
   loadGraphQLHTTPSubgraph,
 } from '@graphql-mesh/compose-cli';
-import { MapperKind, mapSchema } from '@graphql-tools/utils';
 import { loadOpenAPISubgraph } from '@omnigraph/openapi';
 import { loadProtobufSubgraph } from '@omnigraph/protobuf';
 
 /**
  * Hide Query.bookSells from clients without orphaning the Sells type
- * (filter-schema would mark Sells @inaccessible and drop Store.bookSells).
+ * (createFilterTransform would mark Sells @inaccessible and break Store.bookSells).
  */
 function hideQueryBookSells(schema: GraphQLSchema): GraphQLSchema {
-  return mapSchema(schema, {
-    [MapperKind.ROOT_FIELD]: (fieldConfig, fieldName, typeName) => {
-      if (typeName === 'Query' && fieldName === 'bookSells') {
-        const extensions: any = (fieldConfig.extensions ||= {});
-        const directives = { ...(extensions.directives || {}) };
-        directives.inaccessible = [{}];
-        extensions.directives = directives;
-        fieldConfig.astNode = undefined;
-      }
-      return fieldConfig;
-    },
-  });
+  const bookSells = schema.getQueryType()?.getFields().bookSells;
+  if (bookSells) {
+    addInaccessibleDirective(bookSells);
+  }
+  return schema;
 }
 
 export const composeConfig = defineComposeConfig({
