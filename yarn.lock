@@ -35,10 +35,10 @@
     "@apollo/utils.keyvaluecache" "^2.1.0 || ^3.0.0 || ^4.0.0"
     "@apollo/utils.logger" "^2.0.0 || ^3.0.0"
 
-"@apollo/subgraph@^2.17.0":
-  version "2.17.0"
-  resolved "https://registry.yarnpkg.com/@apollo/subgraph/-/subgraph-2.17.0.tgz#2aa3e93296f4443feb0e62db8ac9800c1727dcf7"
-  integrity sha512-q4T0sFiYfQC5Vk/qNRVpjpCdKL+++p7Zly4hZHeRY8qh5Mg2KzS5f/IMv53y8lcuxHgkv9auZPQUsk1ehv1uPQ==
+"@apollo/subgraph@^2.17.0", "@apollo/subgraph@^2.17.1":
+  version "2.17.1"
+  resolved "https://registry.yarnpkg.com/@apollo/subgraph/-/subgraph-2.17.1.tgz#54292af8df045c48edc1c8f049cdabf808d8f617"
+  integrity sha512-wKVPkFiZAE2GpBUMJZ9MSJEYAin3G5T0LnuVcbklHvkz4+b83t1QMpQ2Fdgcd48REUaHwpotdsEX5GamkC8RBg==
   dependencies:
     "@apollo/cache-control-types" "^1.0.3"
     "@graphql-tools/utils" "^12.0.0"
@@ -674,7 +674,7 @@
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.12.tgz#afefe785949f16ac4cdd1e695935a321572dd56a"
   integrity sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==
 
-"@graphql-hive/core@0.25.0":
+"@graphql-hive/core@0.25.0", "@graphql-hive/core@^0.25.0":
   version "0.25.0"
   resolved "https://registry.yarnpkg.com/@graphql-hive/core/-/core-0.25.0.tgz#e3a3df675a11273f50add6f3f320b3762147f402"
   integrity sha512-sQ+b9VriGtujI+V6vbWuH0ST+BZCDkwMHpykmHeaGCTzZUfb8ySTSet6yWhY0LY+TJPPA+mpwyis32GsJS+2iA==
@@ -683,22 +683,6 @@
     "@graphql-hive/signal" "^3.0.0"
     "@graphql-tools/utils" "^13.2.2"
     "@whatwg-node/fetch" "^0.10.13"
-    async-retry "^1.3.3"
-    events "^3.3.0"
-    js-md5 "0.8.3"
-    lodash.sortby "^4.7.0"
-    tiny-lru "^11.4.7"
-    tslib "^2.8.1"
-
-"@graphql-hive/core@^0.25.0":
-  version "0.25.1"
-  resolved "https://registry.yarnpkg.com/@graphql-hive/core/-/core-0.25.1.tgz#c21561e5f98dcd62312bcc76bb3b3f1adf543d64"
-  integrity sha512-HbYFuEceXuYxl7grTNjYvvcRM+gOrHI2+lP1EI0fczAq4mk6ofbpGRpnqqqXfbq/6zFOyOaeAvbZSyb5y4nZNQ==
-  dependencies:
-    "@graphql-hive/logger" "^1.1.1"
-    "@graphql-hive/signal" "^3.0.0"
-    "@graphql-tools/utils" "^13.2.3"
-    "@whatwg-node/fetch" "^0.12.1"
     async-retry "^1.3.3"
     events "^3.3.0"
     js-md5 "0.8.3"
@@ -892,10 +876,10 @@
   dependencies:
     "@graphql-hive/laboratory" "0.4.1"
 
-"@graphql-hive/signal@^3.0.0":
-  version "3.0.0"
-  resolved "https://registry.yarnpkg.com/@graphql-hive/signal/-/signal-3.0.0.tgz#8da4e249ebf86a2c38cdc6807edbadabf6960f9f"
-  integrity sha512-jEzp7y+2vuSrGhtd8rURSPgPEqOEO4STV8NrWKGnUtSfMqZfiWuMAbBR1ZZGJOVepbAxpeXxdY+j+Nfs43BGLQ==
+"@graphql-hive/signal@^3.0.0", "@graphql-hive/signal@^3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@graphql-hive/signal/-/signal-3.1.0.tgz#6449d73ff42763df4cbd98e28aff865d9063538f"
+  integrity sha512-Nppi0rdZgWvTAWXf+vD7DZR74SUgovJU1nBLUuVZJiw8sYwBmfRBzu+VCHKT9Rs1w7biynPHn5iMqHDazj5dfw==
 
 "@graphql-hive/yoga@^0.51.0":
   version "0.51.0"
@@ -905,52 +889,52 @@
     "@graphql-hive/core" "0.25.0"
     "@graphql-hive/logger" "^1.1.1"
 
-"@graphql-mesh/cache-cfw-kv@0.109.0", "@graphql-mesh/cache-cfw-kv@^0.108.3":
-  version "0.109.0"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/cache-cfw-kv/-/cache-cfw-kv-0.109.0.tgz#8e718ba61698778b9c7a47e5da10b9c7e32df4c1"
-  integrity sha512-ln+LgE2BPJBfcYwxLIFh4V182E0UNfWMoCkUDYDmw3HF4zUNToGl2xO6V5Z9e+HpRSi8I7+e75RpjHzXilcPrw==
+"@graphql-mesh/cache-cfw-kv@0.109.1", "@graphql-mesh/cache-cfw-kv@^0.108.3":
+  version "0.109.1"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/cache-cfw-kv/-/cache-cfw-kv-0.109.1.tgz#0ab6b8d0d9fa8b3f2907bfb568ccaa600f4e8a52"
+  integrity sha512-Ab06N0IUcXwPShsw61O8HfW9uhjq3VXjNIwkp/jmuFwQhIGTk8UUloYT1JcZJFPBAaZsmjwzlxLRCFfrYM5u0Q==
   dependencies:
     "@graphql-hive/logger" "^2.0.0"
-    "@graphql-mesh/types" "^0.108.0"
-    "@graphql-mesh/utils" "^0.108.0"
+    "@graphql-mesh/types" "^0.108.1"
+    "@graphql-mesh/utils" "^0.108.3"
     "@whatwg-node/promise-helpers" "^2.0.2"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
 
-"@graphql-mesh/cache-inmemory-lru@0.12.0", "@graphql-mesh/cache-inmemory-lru@^0.12.0":
-  version "0.12.0"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/cache-inmemory-lru/-/cache-inmemory-lru-0.12.0.tgz#10504367b53878b0b29f98bf59ef9c1428e8d372"
-  integrity sha512-aF1ZfF+g0mBBa5R371jcWWxgIfugWqBmVqeQODPql7r/7nSuBpt0m+i9MDIyunM6Qq6kc+RdKWTj7tJTGvYbxw==
+"@graphql-mesh/cache-inmemory-lru@0.12.1", "@graphql-mesh/cache-inmemory-lru@^0.12.1":
+  version "0.12.1"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/cache-inmemory-lru/-/cache-inmemory-lru-0.12.1.tgz#6ecbd7da9077f957075c8461a84c413df93e79e1"
+  integrity sha512-Xv/jfgPiRQWh1MdhYXe9Pqg1o7QDi/8Zeu8UBdvdQck6Py2Q+0ht2BegQtjsGlJvEwgKH1XPhJPnn6U98azznA==
   dependencies:
-    "@graphql-mesh/types" "^0.108.0"
-    "@graphql-mesh/utils" "^0.108.0"
+    "@graphql-mesh/types" "^0.108.1"
+    "@graphql-mesh/utils" "^0.108.3"
     "@whatwg-node/disposablestack" "^0.1.0"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
 
-"@graphql-mesh/cache-localforage@0.109.0", "@graphql-mesh/cache-localforage@^0.108.3":
-  version "0.109.0"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/cache-localforage/-/cache-localforage-0.109.0.tgz#0121ab98f15b44c69aa76a685ed9240544c4319d"
-  integrity sha512-rFVmmzBiOOQwEqmwL1O5DjDXssRZeqEvHHUbo4BtcISJgcthj381mZz5gKHAWsgrhGa6K3cdXd4hbvKgKQCOXw==
+"@graphql-mesh/cache-localforage@0.109.1", "@graphql-mesh/cache-localforage@^0.108.3":
+  version "0.109.1"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/cache-localforage/-/cache-localforage-0.109.1.tgz#525a716c89f4649e1e2e7c8fb3a6b177a8ab1002"
+  integrity sha512-vdpBOgfdI+aevYSpmotP/kLSuyCglQ4kBDHNt5YFqvInQl4m1qcMawGLoU+PCCLgyRnb53GTSdIMqf1WJwklmA==
   dependencies:
-    "@graphql-mesh/cache-inmemory-lru" "^0.12.0"
-    "@graphql-mesh/types" "^0.108.0"
-    "@graphql-mesh/utils" "^0.108.0"
+    "@graphql-mesh/cache-inmemory-lru" "^0.12.1"
+    "@graphql-mesh/types" "^0.108.1"
+    "@graphql-mesh/utils" "^0.108.3"
     localforage "1.10.0"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
 
-"@graphql-mesh/cache-redis@0.109.0", "@graphql-mesh/cache-redis@^0.108.3":
-  version "0.109.0"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/cache-redis/-/cache-redis-0.109.0.tgz#7e31404f96e890d97a049fc02691fb075cf8b49a"
-  integrity sha512-AougYNoKGgkpt1Om/v8DWuSFIP0UmcRV6zEYIunlLRNWLgwTWvffmwPEW5XMk4hqH+owEwBnn3cHPyOcNIzklA==
+"@graphql-mesh/cache-redis@0.109.4", "@graphql-mesh/cache-redis@^0.108.3":
+  version "0.109.4"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/cache-redis/-/cache-redis-0.109.4.tgz#e4246dbe6fb143e1d90b5dd78e570f80f4bc7802"
+  integrity sha512-ke1NqM7R8piKwSZ7c48IBTxPT+ZcemdNWF5IzxKVqqqPboqBkwxZ3sylBPMJax1jJ0/++pXcbBtXVwHA0g/Mgg==
   dependencies:
     "@graphql-hive/logger" "^2.0.0"
     "@graphql-mesh/cross-helpers" "^0.4.19"
-    "@graphql-mesh/string-interpolation" "^0.6.0"
-    "@graphql-mesh/types" "^0.108.0"
+    "@graphql-mesh/string-interpolation" "^0.6.3"
+    "@graphql-mesh/types" "^0.108.1"
     "@opentelemetry/api" "^1.10.0"
     "@whatwg-node/disposablestack" "^0.1.0"
-    ioredis "^6.0.0"
-    ioredis-mock "^8.13.1"
-    tslib "^2.4.0"
+    ioredis "^6.1.1"
+    ioredis-mock "^9.0.0"
+    tslib "^2.9.1"
 
 "@graphql-mesh/cache-upstash-redis@^0.4.3":
   version "0.4.3"
@@ -1012,33 +996,41 @@
     snake-case "^3.0.0"
     tslib "^2.4.0"
 
-"@graphql-mesh/fusion-runtime@3.0.2", "@graphql-mesh/fusion-runtime@^2.0.0":
-  version "3.0.2"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/fusion-runtime/-/fusion-runtime-3.0.2.tgz#383cb005eccca35f185dd24920a45c209c80954e"
-  integrity sha512-K0ciTsEBLt5DMlIgZcN0e3ByX3ID/6h92TOnOQbSWDt53BVrrfw9N142FXEPceww7bnknmgBAoYArie27uQ8CQ==
+"@graphql-mesh/fusion-runtime@3.0.13", "@graphql-mesh/fusion-runtime@^2.0.0":
+  version "3.0.13"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/fusion-runtime/-/fusion-runtime-3.0.13.tgz#84c792dd7f51cdcb4605d4d997020744a989b427"
+  integrity sha512-CLZc/wrR38q1hz7HYuzl31ytC8ujLBLK/jkYWrBlhOI5uW7u8qAC5N0YP9fc3tjWrBR1v5fFHMuddLcETmh9Ig==
   dependencies:
     "@envelop/core" "^6.0.1"
     "@envelop/instrumentation" "^2.0.1"
     "@graphql-hive/logger" "^2.0.0"
     "@graphql-mesh/cross-helpers" "^0.4.19"
-    "@graphql-mesh/json-selection" "^0.1.0"
-    "@graphql-mesh/string-interpolation" "^0.6.1"
-    "@graphql-mesh/transport-common" "^2.0.2"
-    "@graphql-mesh/types" "^0.108.0"
-    "@graphql-mesh/utils" "^0.108.1"
-    "@graphql-tools/batch-execute" "^11.0.1"
-    "@graphql-tools/delegate" "^14.0.1"
+    "@graphql-mesh/json-selection" "^0.1.3"
+    "@graphql-mesh/string-interpolation" "^0.6.4"
+    "@graphql-mesh/transport-common" "^2.0.5"
+    "@graphql-mesh/types" "^0.108.1"
+    "@graphql-mesh/utils" "^0.108.4"
+    "@graphql-tools/batch-execute" "^11.0.4"
+    "@graphql-tools/delegate" "^14.0.5"
     "@graphql-tools/executor" "^4.1.10"
-    "@graphql-tools/federation" "^6.0.2"
+    "@graphql-tools/federation" "^6.0.13"
     "@graphql-tools/merge" "^10.0.10"
-    "@graphql-tools/stitch" "^12.0.1"
-    "@graphql-tools/stitching-directives" "^5.0.2"
+    "@graphql-tools/stitch" "^12.0.12"
+    "@graphql-tools/stitching-directives" "^5.0.6"
     "@graphql-tools/utils" "^13.2.3"
-    "@graphql-tools/wrap" "^12.0.2"
+    "@graphql-tools/wrap" "^12.0.6"
     "@whatwg-node/disposablestack" "^0.1.0"
     "@whatwg-node/promise-helpers" "^2.0.2"
     change-case "^4.1.2"
     graphql-yoga "^6.1.1"
+    tslib "^2.9.1"
+
+"@graphql-mesh/hash-sha256@^0.0.1":
+  version "0.0.1"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/hash-sha256/-/hash-sha256-0.0.1.tgz#e2f5de3864368a8b980527b4b4d23fc2872103c7"
+  integrity sha512-kC24/ArouGI4KCDyoZ187jJmUmGcp5nlGhveyzZLYNsHLGF09c5TeGRzzN5OuLkNV8S6cBibo1jWelzeWYAGbw==
+  dependencies:
+    "@whatwg-node/fetch" "^0.12.1"
     tslib "^2.9.1"
 
 "@graphql-mesh/hmac-upstream-signature@^3.1.0":
@@ -1054,13 +1046,13 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.9.1"
 
-"@graphql-mesh/json-selection@^0.1.0":
-  version "0.1.0"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/json-selection/-/json-selection-0.1.0.tgz#5da38bd0dadb3dcc1b48ef34af259da5bdc6cd90"
-  integrity sha512-dZvqeVCpC5uxastFuggHD9YWordTwwj/q7iuqdhIn1Y9mj7Bo+XYeCbJoS6IIRNBa/w6HtlNKcoilaxOAi61Pg==
+"@graphql-mesh/json-selection@^0.1.0", "@graphql-mesh/json-selection@^0.1.3":
+  version "0.1.3"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/json-selection/-/json-selection-0.1.3.tgz#1f5ed0c2f00dda73b49b670f57b1b14c1f8d7431"
+  integrity sha512-EphjZIJYYoynD9mPaBSSwJ2nbCgCSLOruBxResD4W1ibbis7ZzxmLsiKxwzlZP0yckhTsQGHxps/hqtg1X8r8g==
   dependencies:
     "@graphql-tools/utils" "^13.2.3"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
 
 "@graphql-mesh/plugin-http-cache@^0.108.3":
   version "0.108.3"
@@ -1151,34 +1143,34 @@
     lodash.get "^4.4.2"
     tslib "^2.4.0"
 
-"@graphql-mesh/string-interpolation@^0.6.0", "@graphql-mesh/string-interpolation@^0.6.1":
-  version "0.6.1"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/string-interpolation/-/string-interpolation-0.6.1.tgz#7d772a7c3b1b2caa8d02858efc31898265560209"
-  integrity sha512-Y/IQJTWpObV6fgMNxWyDXZ3h6x5m/7I+hSQ6+GHYy417PRdzik0HkTZP64LGj0dL28VJfK1dYQJrPxhEml55xA==
+"@graphql-mesh/string-interpolation@^0.6.0", "@graphql-mesh/string-interpolation@^0.6.1", "@graphql-mesh/string-interpolation@^0.6.3", "@graphql-mesh/string-interpolation@^0.6.4":
+  version "0.6.4"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/string-interpolation/-/string-interpolation-0.6.4.tgz#55c0b253fecc64e836b0f09e5a892050b28d89ff"
+  integrity sha512-7K/smeJQMQeMC29JLwjWuLDTjcsuGAMBlu/IxRepeiNBDj2S34ngDNFMagNkwM0mfAQFEc67F2IxLeR+4+u2fQ==
   dependencies:
-    "@graphql-mesh/json-selection" "^0.1.0"
+    "@graphql-mesh/json-selection" "^0.1.3"
     dayjs "^1.11.23"
     json-pointer "^0.6.2"
     lodash.get "^4.4.2"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
 
-"@graphql-mesh/transport-common@^2.0.0", "@graphql-mesh/transport-common@^2.0.1", "@graphql-mesh/transport-common@^2.0.2":
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-common/-/transport-common-2.0.2.tgz#dac117522636308b297a695f448dee0b843e227b"
-  integrity sha512-qAfR520ft9Y8jeV4pPsqOrNvPHpFJ3SZTf5aqgAEqoXfMZa42335tDNa8ZBuqPNo28dFqJ6eifS2XJcdeyFRnQ==
+"@graphql-mesh/transport-common@^2.0.0", "@graphql-mesh/transport-common@^2.0.1", "@graphql-mesh/transport-common@^2.0.2", "@graphql-mesh/transport-common@^2.0.5":
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-common/-/transport-common-2.0.5.tgz#27f578e1ee3fa3df1eee5d7a41292dea03b580eb"
+  integrity sha512-pXECk7OiS195/CCvu6n61g0txEwjhFKahZHSOxam2zsIsAlje1K3eGjSqPsyIG2RpIswErvZBOuWFXbUvRvUFw==
   dependencies:
     "@envelop/core" "^6.0.1"
     "@graphql-hive/logger" "^2.0.0"
     "@graphql-hive/pubsub" "^3.0.0"
-    "@graphql-hive/signal" "^3.0.0"
-    "@graphql-mesh/types" "^0.108.0"
+    "@graphql-hive/signal" "^3.1.0"
+    "@graphql-mesh/types" "^0.108.1"
     "@graphql-tools/executor" "^4.1.10"
-    "@graphql-tools/executor-common" "^2.0.1"
+    "@graphql-tools/executor-common" "^2.1.1"
     "@graphql-tools/utils" "^13.2.3"
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.9.1"
 
-"@graphql-mesh/transport-connect@^0.13.0", "@graphql-mesh/transport-connect@^0.13.2":
+"@graphql-mesh/transport-connect@^0.13.0":
   version "0.13.2"
   resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-connect/-/transport-connect-0.13.2.tgz#c77f3cf01d1c1ace0b35dac6f485ae40cb913beb"
   integrity sha512-mKhsCYxzS6s5gaZJpc6OW1n1ekKcfOpWQ1gIYKO2TY4hxvnzAR/CUKXSus2CZISN9/0WkiZts8w083pizjGx6g==
@@ -1206,6 +1198,34 @@
     qs "^6.17.1"
     tslib "^2.4.0"
 
+"@graphql-mesh/transport-connect@^0.14.0":
+  version "0.14.1"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-connect/-/transport-connect-0.14.1.tgz#1f5837635aacfb20002c9e8bfd553196f5d66fce"
+  integrity sha512-k7k6qbyGo1BUBKUvtLApUkkZ9eJ1lwrJzuktQpBOG2dsxONFhYtLQepwwnjC49HU0k1QKIQEDtMaDmqTAy2AeA==
+  dependencies:
+    "@apollo/subgraph" "^2.17.1"
+    "@graphql-hive/logger" "^2.0.0"
+    "@graphql-hive/signal" "^3.1.0"
+    "@graphql-mesh/cross-helpers" "^0.4.19"
+    "@graphql-mesh/json-selection" "^0.1.3"
+    "@graphql-mesh/string-interpolation" "^0.6.4"
+    "@graphql-mesh/transport-common" "^2.0.5"
+    "@graphql-mesh/types" "^0.108.1"
+    "@graphql-mesh/utils" "^0.108.4"
+    "@graphql-tools/utils" "^13.2.3"
+    "@whatwg-node/fetch" "^0.12.1"
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    dataloader "^2.2.2"
+    dset "^3.1.3"
+    fast-xml-parser "^5.12.1"
+    graphql-fields "^2.0.3"
+    graphql-scalars "^2.0.1"
+    http-string-parser "^0.0.6"
+    json-machete "^0.98.1"
+    pascal-case "^3.1.2"
+    qs "^6.17.2"
+    tslib "^2.9.1"
+
 "@graphql-mesh/transport-http-callback@^2.0.0":
   version "2.0.2"
   resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-http-callback/-/transport-http-callback-2.0.2.tgz#baa62a06217c5b3f44bff766c92c6ebadeab26cf"
@@ -1225,32 +1245,34 @@
     tslib "^2.9.1"
 
 "@graphql-mesh/transport-http@^2.0.0", "@graphql-mesh/transport-http@^2.0.3":
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-http/-/transport-http-2.0.3.tgz#3645f8ecd89cce29ae16656be1b95d8dbb8e2885"
-  integrity sha512-7/DNn6ubnqQlEh/ToNYvvvi88zYmq2Yz3q2kXJrYZI0FM1bLadUP0X5qfSoSfzw7ZjONmkVxD5iFrcMOzOR5Iw==
+  version "2.0.6"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-http/-/transport-http-2.0.6.tgz#03d5573776266a4b60d900a0f6b57c55d851d939"
+  integrity sha512-2lYm2XWjgEZfN+yQnoZ4vJwESRtKHsBZbHLzpGBkPo7yErS/p2ruR14QGQoylIkXOvmWmh2wLqfZ1DVmybDChA==
   dependencies:
     "@graphql-mesh/cross-helpers" "^0.4.19"
-    "@graphql-mesh/string-interpolation" "^0.6.1"
-    "@graphql-mesh/transport-common" "^2.0.2"
-    "@graphql-mesh/types" "^0.108.0"
-    "@graphql-mesh/utils" "^0.108.1"
-    "@graphql-tools/executor-http" "^4.0.3"
+    "@graphql-mesh/string-interpolation" "^0.6.4"
+    "@graphql-mesh/transport-common" "^2.0.5"
+    "@graphql-mesh/types" "^0.108.1"
+    "@graphql-mesh/utils" "^0.108.4"
+    "@graphql-tools/executor-http" "^4.1.2"
     "@graphql-tools/utils" "^13.2.3"
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.9.1"
 
 "@graphql-mesh/transport-protobuf@^0.8.0":
-  version "0.8.0"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-protobuf/-/transport-protobuf-0.8.0.tgz#8ee9ce9bbe57b10f0476597186c42a925a03758e"
-  integrity sha512-P54nieWiaulChu3eFA9aOVy2RuAjvDC1Xp8y2BHOPBH9JLv2OLSEnUaOzDH1JrbyOXfzcr5FWvfGIuTHlislyw==
+  version "0.8.3"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/transport-protobuf/-/transport-protobuf-0.8.3.tgz#edac125bad150ddc90ed6fafd242a17851008e29"
+  integrity sha512-WcOhR2gp9Zl6VhoqHWTAsdB0/Bx4OuTQf76FAaFpn8tkJCFiDiUZLE9gvpx3gHzgbmp0v3RH6QaTm8LwB6lFxw==
   dependencies:
-    "@apollo/subgraph" "^2.17.0"
+    "@apollo/subgraph" "^2.17.1"
     "@graphql-hive/logger" "^2.0.0"
     "@graphql-mesh/cross-helpers" "^0.4.19"
-    "@graphql-mesh/string-interpolation" "^0.6.0"
-    "@graphql-mesh/transport-common" "^2.0.1"
-    "@graphql-mesh/types" "^0.108.0"
-    "@graphql-mesh/utils" "^0.108.0"
+    "@graphql-mesh/hash-sha256" "^0.0.1"
+    "@graphql-mesh/string-interpolation" "^0.6.4"
+    "@graphql-mesh/transport-common" "^2.0.5"
+    "@graphql-mesh/types" "^0.108.1"
+    "@graphql-mesh/utils" "^0.108.4"
+    "@graphql-tools/executor-common" "^2.1.1"
     "@graphql-tools/utils" "^13.2.3"
     "@grpc/grpc-js" "^1.14.7"
     "@grpc/proto-loader" "^0.8.1"
@@ -1261,7 +1283,7 @@
     lodash.get "^4.4.2"
     long "4.0.0"
     protobufjs "^8.8.1"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
 
 "@graphql-mesh/transport-ws@^3.0.0":
   version "3.0.2"
@@ -1278,65 +1300,65 @@
     graphql-ws "^6.4.3"
     tslib "^2.9.1"
 
-"@graphql-mesh/types@0.108.0", "@graphql-mesh/types@^0.107.3", "@graphql-mesh/types@^0.108.0":
-  version "0.108.0"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/types/-/types-0.108.0.tgz#db47215c154d2c90d06ba69edb600ba14d156fb6"
-  integrity sha512-v8xVSO7CEPfmKkWXG+5jJtdz9p8Qe32dHMBlUsRhsFdFitypWShl1f6KtrP0LZmXxmcEzjJ9kt/TYhg/RjbYtg==
+"@graphql-mesh/types@0.108.1", "@graphql-mesh/types@^0.107.3", "@graphql-mesh/types@^0.108.0", "@graphql-mesh/types@^0.108.1":
+  version "0.108.1"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/types/-/types-0.108.1.tgz#19e4b5c8cf0dafc273391015c57a0a6bcb59ad63"
+  integrity sha512-e8Iy3kPN/xE8rxcWbSr19wzDANUIOkmLyv85wY0MVArYcbogRMAU4l9+zyEYjj49ye9m9LGrsR3ajke6qJTS6g==
   dependencies:
     "@graphql-hive/logger" "^2.0.0"
     "@graphql-hive/pubsub" "^3.0.0"
-    "@graphql-tools/batch-delegate" "^11.0.1"
-    "@graphql-tools/delegate" "^14.0.0"
+    "@graphql-tools/batch-delegate" "^11.0.4"
+    "@graphql-tools/delegate" "^14.0.3"
     "@graphql-tools/utils" "^13.2.3"
     "@graphql-typed-document-node/core" "^3.2.0"
     "@repeaterjs/repeater" "^3.1.0"
     "@whatwg-node/disposablestack" "^0.1.0"
     "@whatwg-node/promise-helpers" "^2.0.2"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
 
-"@graphql-mesh/utils@0.108.1", "@graphql-mesh/utils@^0.107.3", "@graphql-mesh/utils@^0.108.0", "@graphql-mesh/utils@^0.108.1":
-  version "0.108.1"
-  resolved "https://registry.yarnpkg.com/@graphql-mesh/utils/-/utils-0.108.1.tgz#ba222c0cda04b0aa8d2d7cda8425f1844a60d561"
-  integrity sha512-duAELZCOUHoVVnuIyd1kgY+6O4TyK/63IwSwJhefCc1JHC4k56aNVggI9nP7zFKtVYh5cS/AfnhryFgswhEEnQ==
+"@graphql-mesh/utils@0.108.4", "@graphql-mesh/utils@^0.107.3", "@graphql-mesh/utils@^0.108.0", "@graphql-mesh/utils@^0.108.1", "@graphql-mesh/utils@^0.108.3", "@graphql-mesh/utils@^0.108.4":
+  version "0.108.4"
+  resolved "https://registry.yarnpkg.com/@graphql-mesh/utils/-/utils-0.108.4.tgz#d10fd048f459c9123513ac1233109990bb751038"
+  integrity sha512-sZRh8NrabyxakAbH0RzDOoR/aO1ebv6P8c5sPCfDPnv9pVKjXH+5oXVLgWMt7gL55P+FovCPbngxkAuy2Sv67A==
   dependencies:
     "@envelop/instrumentation" "^2.0.1"
     "@graphql-hive/logger" "^2.0.0"
     "@graphql-hive/pubsub" "^3.0.0"
     "@graphql-mesh/cross-helpers" "^0.4.19"
-    "@graphql-mesh/json-selection" "^0.1.0"
-    "@graphql-mesh/string-interpolation" "^0.6.1"
-    "@graphql-mesh/types" "^0.108.0"
-    "@graphql-tools/batch-delegate" "^11.0.2"
-    "@graphql-tools/delegate" "^14.0.1"
+    "@graphql-mesh/json-selection" "^0.1.3"
+    "@graphql-mesh/string-interpolation" "^0.6.4"
+    "@graphql-mesh/types" "^0.108.1"
+    "@graphql-tools/batch-delegate" "^11.0.5"
+    "@graphql-tools/delegate" "^14.0.4"
     "@graphql-tools/utils" "^13.2.3"
-    "@graphql-tools/wrap" "^12.0.2"
+    "@graphql-tools/wrap" "^12.0.5"
     "@whatwg-node/disposablestack" "^0.1.0"
     "@whatwg-node/fetch" "^0.12.1"
     "@whatwg-node/promise-helpers" "^2.0.2"
     dset "^3.1.2"
-    js-yaml "^5.2.3"
+    js-yaml "^5.6.0"
     lodash.get "^4.4.2"
     lodash.topath "^4.5.2"
     tiny-lru "^13.1.1"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
 
-"@graphql-tools/batch-delegate@^11.0.0", "@graphql-tools/batch-delegate@^11.0.1", "@graphql-tools/batch-delegate@^11.0.2":
-  version "11.0.2"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/batch-delegate/-/batch-delegate-11.0.2.tgz#5eeaea679b9bceb4336c59e87103407fc8a51b27"
-  integrity sha512-jFoXm2QbQCaC45EbfGxSI5rpDjVJ62W6r7mXQyI5op32VpqQeVIHC/jBCbIZeSjE0CAvMnNstZTJRr35SL2Sow==
+"@graphql-tools/batch-delegate@^11.0.0", "@graphql-tools/batch-delegate@^11.0.4", "@graphql-tools/batch-delegate@^11.0.5", "@graphql-tools/batch-delegate@^11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/batch-delegate/-/batch-delegate-11.0.6.tgz#22bf0a6a72acc1b8ba1417814ebf0bd727492c59"
+  integrity sha512-nA0cNzrrdn7OwElBwPBHJcMLAtyktF5otDAzbWbn0aVMh/I+Nc+e3VoqQsO111/RhqTeoGzpTgmZIvMlxDoKmQ==
   dependencies:
-    "@graphql-tools/delegate" "^14.0.1"
+    "@graphql-tools/delegate" "^14.0.5"
     "@graphql-tools/utils" "^13.2.3"
     "@whatwg-node/promise-helpers" "^2.0.2"
     dataloader "^2.2.3"
     tslib "^2.9.1"
 
-"@graphql-tools/batch-execute@^11.0.0", "@graphql-tools/batch-execute@^11.0.1":
-  version "11.0.1"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/batch-execute/-/batch-execute-11.0.1.tgz#f947f6cd6788524a9896e967efa86dace8b81b22"
-  integrity sha512-MPnQTx/Xis1W3YwWESyUVJdkTiO+Kwn+l+UScuilEbSRv9RjGfjfDqoILXwrAywhUGTniXCirRDxbswssOeIFQ==
+"@graphql-tools/batch-execute@^11.0.0", "@graphql-tools/batch-execute@^11.0.4":
+  version "11.0.4"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/batch-execute/-/batch-execute-11.0.4.tgz#5c29ec01c63062c86579063e8ef6e1b91c64bea6"
+  integrity sha512-aiYG+hJFjX2N5S2bh4jDeTcI5iMM9Ra60D/B7W302zpQgizJ/lV3FJXGtCcem/FtjCEO1LzE6BkQN1Ulsad6+A==
   dependencies:
-    "@graphql-hive/signal" "^3.0.0"
+    "@graphql-hive/signal" "^3.1.0"
     "@graphql-tools/utils" "^13.2.3"
     "@whatwg-node/promise-helpers" "^2.0.2"
     dataloader "^2.2.3"
@@ -1366,12 +1388,12 @@
     dataloader "^2.2.3"
     tslib "^2.9.1"
 
-"@graphql-tools/delegate@^14.0.0", "@graphql-tools/delegate@^14.0.1":
-  version "14.0.1"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/delegate/-/delegate-14.0.1.tgz#b87a16d40c39b350818f89adc6aeb3ee59204fee"
-  integrity sha512-3yvYIZnA78QBOlQRbOnADpeomeA6xEbWp2WYVocyadMrOn5PjzwJHayav72XltzMkbuWgXpAy+LXpDUV5f9tYA==
+"@graphql-tools/delegate@^14.0.0", "@graphql-tools/delegate@^14.0.3", "@graphql-tools/delegate@^14.0.4", "@graphql-tools/delegate@^14.0.5":
+  version "14.0.5"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/delegate/-/delegate-14.0.5.tgz#5186b909a4d0293aae0c506e5ec86e54c011b281"
+  integrity sha512-rUdvSFmSdKH+6sZ2z1dOXJweEA+U9jXzewfvYNWYrDycQGUcTknuELb8RWywImtkRv/XCgfd0jC0u/MWtsnZjw==
   dependencies:
-    "@graphql-tools/batch-execute" "^11.0.1"
+    "@graphql-tools/batch-execute" "^11.0.4"
     "@graphql-tools/executor" "^4.1.10"
     "@graphql-tools/schema" "^11.0.10"
     "@graphql-tools/utils" "^13.2.3"
@@ -1379,13 +1401,14 @@
     dataloader "^2.2.3"
     tslib "^2.9.1"
 
-"@graphql-tools/executor-common@^2.0.0", "@graphql-tools/executor-common@^2.0.1":
-  version "2.0.1"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/executor-common/-/executor-common-2.0.1.tgz#4c279f7724e0649456722988fb3cd97a0ae67b04"
-  integrity sha512-yb1nti1lIQ1UzIV50WmYGs717XJtufBGhRs/7t0YR7wta0pUYOU79CIvdkQORdQhY0ZUjOpRxB5ImCtkojIPWQ==
+"@graphql-tools/executor-common@^2.0.0", "@graphql-tools/executor-common@^2.0.1", "@graphql-tools/executor-common@^2.1.1":
+  version "2.1.1"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/executor-common/-/executor-common-2.1.1.tgz#6608525d9f32deb17a5c236de9a44d33a6c989ec"
+  integrity sha512-0JKnDOYea88H0zz9cyXh4GxBdAUG6TFMy8vZ1osQ3/c36g1xG0d4sFG8boNdg0i5QmtIi/dkb0fxu0JKyJkOsQ==
   dependencies:
     "@envelop/core" "^6.0.1"
     "@graphql-tools/utils" "^13.2.3"
+    "@whatwg-node/fetch" "^0.12.1"
 
 "@graphql-tools/executor-graphql-ws@^4.0.0", "@graphql-tools/executor-graphql-ws@^4.0.2":
   version "4.0.2"
@@ -1398,13 +1421,14 @@
     graphql-ws "^6.4.3"
     tslib "^2.9.1"
 
-"@graphql-tools/executor-http@^4.0.0", "@graphql-tools/executor-http@^4.0.3":
-  version "4.0.3"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/executor-http/-/executor-http-4.0.3.tgz#9462d20c4a779dbc82eb821b4e720138a64b9200"
-  integrity sha512-tiy32E7JFbi60QNiTEDnpvDjswPj/hKOk1SimuzYP8Igoep6kT2fxk18xIQcTDZECjC9Z7nDTYnh1Ukw8V12YA==
+"@graphql-tools/executor-http@^4.0.0", "@graphql-tools/executor-http@^4.1.2":
+  version "4.1.2"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/executor-http/-/executor-http-4.1.2.tgz#ef904ac72e3d2a59adc89e50edefe5c6447591ab"
+  integrity sha512-d+LXsj9xDLL+7avPZZuq52IdPPHg5G2+riE6AdXFqKv6KLO+yKlzQg3OtQZqyscYhoMU4Pq5cTKU+VdRglD3gQ==
   dependencies:
-    "@graphql-hive/signal" "^3.0.0"
-    "@graphql-tools/executor-common" "^2.0.1"
+    "@graphql-hive/signal" "^3.1.0"
+    "@graphql-mesh/hash-sha256" "^0.0.1"
+    "@graphql-tools/executor-common" "^2.1.1"
     "@graphql-tools/utils" "^13.2.3"
     "@repeaterjs/repeater" "^3.1.0"
     "@whatwg-node/disposablestack" "^0.1.0"
@@ -1481,20 +1505,20 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.9.1"
 
-"@graphql-tools/federation@^6.0.2":
-  version "6.0.2"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/federation/-/federation-6.0.2.tgz#6a0376373d9cd2fee2f30ddcbfd091a98e136da5"
-  integrity sha512-pSLNEgWcX2C5eWglUUAxWBU6bfVCsgrFc5AJStf8i8ZH6A+SKjc+SmRWX5co1MyJZgmDGKsS2XruSRhbRaCfDQ==
+"@graphql-tools/federation@^6.0.13":
+  version "6.0.13"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/federation/-/federation-6.0.13.tgz#e697e6b0d6f1a48be60c63df7c09548481043160"
+  integrity sha512-0LVDTquEa6BrKFLteyVZRIUddn0aFVYQrX7H5X+lbeKaiZCIkwIlgw9lrBOLVd2G8wf8Hr4bAhvYiZecxXfHmw==
   dependencies:
     "@apollo/server-gateway-interface" "^2.2.0"
-    "@graphql-tools/delegate" "^14.0.1"
+    "@graphql-tools/delegate" "^14.0.5"
     "@graphql-tools/executor" "^4.1.10"
-    "@graphql-tools/executor-http" "^4.0.3"
+    "@graphql-tools/executor-http" "^4.1.2"
     "@graphql-tools/merge" "^10.0.10"
     "@graphql-tools/schema" "^11.0.10"
-    "@graphql-tools/stitch" "^12.0.1"
+    "@graphql-tools/stitch" "^12.0.12"
     "@graphql-tools/utils" "^13.2.3"
-    "@graphql-tools/wrap" "^12.0.2"
+    "@graphql-tools/wrap" "^12.0.6"
     "@graphql-yoga/typed-event-target" "^4.0.0"
     "@whatwg-node/disposablestack" "^0.1.0"
     "@whatwg-node/events" "^0.1.2"
@@ -1602,30 +1626,30 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.9.1"
 
-"@graphql-tools/stitch@^12.0.1":
-  version "12.0.1"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/stitch/-/stitch-12.0.1.tgz#80ac0e5cd222509e6c9c13809e400e31658e35bb"
-  integrity sha512-0snP184GS0ipTi4EZZJFEzYhC57EQz01EgGm+3RLz68tceslfgcyr28yb4/xJj0/cYX0PUcLKCQxob7lIvyyIA==
+"@graphql-tools/stitch@^12.0.12":
+  version "12.0.12"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/stitch/-/stitch-12.0.12.tgz#2c044e98eb6f5692fca3294f648524e2834cb5b4"
+  integrity sha512-/EJ4OijEbzvjcABuHeEVFNa6Dwqo3ZV2xUF7lzbSsrUtnOvjWZvkIQQFAg63nu0T9aGCA9RTLmYePYytIIbqYw==
   dependencies:
-    "@graphql-mesh/json-selection" "^0.1.0"
-    "@graphql-mesh/string-interpolation" "^0.6.1"
-    "@graphql-mesh/utils" "^0.108.1"
-    "@graphql-tools/batch-delegate" "^11.0.2"
-    "@graphql-tools/delegate" "^14.0.1"
+    "@graphql-mesh/json-selection" "^0.1.3"
+    "@graphql-mesh/string-interpolation" "^0.6.4"
+    "@graphql-tools/batch-delegate" "^11.0.6"
+    "@graphql-tools/batch-execute" "^11.0.4"
+    "@graphql-tools/delegate" "^14.0.5"
     "@graphql-tools/executor" "^4.1.10"
     "@graphql-tools/merge" "^10.0.10"
     "@graphql-tools/schema" "^11.0.10"
     "@graphql-tools/utils" "^13.2.3"
-    "@graphql-tools/wrap" "^12.0.2"
+    "@graphql-tools/wrap" "^12.0.6"
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.9.1"
 
-"@graphql-tools/stitching-directives@^5.0.2":
-  version "5.0.2"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/stitching-directives/-/stitching-directives-5.0.2.tgz#990297d3ffa46f60b1d5594524a8aeed6e63e409"
-  integrity sha512-FiDImOyw7mTef9aZS5ZZDacjnC8w40PMWHKSPlck8L7A2LrHiTF/i9aV4WTmocMGegiTQ2GtUicfV5AUskRJ3A==
+"@graphql-tools/stitching-directives@^5.0.2", "@graphql-tools/stitching-directives@^5.0.6":
+  version "5.0.6"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/stitching-directives/-/stitching-directives-5.0.6.tgz#8a94d87af21446b4a251f7356e5bdcb356f4982f"
+  integrity sha512-SvCQBr8IsciI6XdIzwwuXgYZ0hV7jWQdsFZpdfOEETwZaSD35JXbLNDHWvx/KpkYKMQdJxD0LjyK+M9FBmrsZg==
   dependencies:
-    "@graphql-tools/delegate" "^14.0.1"
+    "@graphql-tools/delegate" "^14.0.5"
     "@graphql-tools/utils" "^13.2.3"
     tslib "^2.9.1"
 
@@ -1686,12 +1710,12 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.4.0"
 
-"@graphql-tools/wrap@^12.0.0", "@graphql-tools/wrap@^12.0.2":
-  version "12.0.2"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/wrap/-/wrap-12.0.2.tgz#a7ccc8e8b5a24318abecda2df3c058d1450dca06"
-  integrity sha512-TfASwmBDEAR8upRH859xMUupb2f1s3RzQwoysjlMOTS8kYQBEHUJ7df0pNWDmlgi3dlGEqh8alMtg2RpEWaKgg==
+"@graphql-tools/wrap@^12.0.0", "@graphql-tools/wrap@^12.0.5", "@graphql-tools/wrap@^12.0.6":
+  version "12.0.6"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/wrap/-/wrap-12.0.6.tgz#4a7555367bb8c1b3d924c32446781345823df453"
+  integrity sha512-H9zU2Q7ueswhrpFuSBk8iRgOredr+RZBpj7yESwrslc9xT6YN+8ma3BL+BYqSZhO2jXFsyYx8gL4INK7yY5n3g==
   dependencies:
-    "@graphql-tools/delegate" "^14.0.1"
+    "@graphql-tools/delegate" "^14.0.5"
     "@graphql-tools/schema" "^11.0.10"
     "@graphql-tools/utils" "^13.2.3"
     "@whatwg-node/promise-helpers" "^2.0.2"
@@ -1860,7 +1884,7 @@
     "@grpc/proto-loader" "^0.8.0"
     "@js-sdsl/ordered-map" "^4.4.2"
 
-"@grpc/proto-loader@0.7.8":
+"@grpc/proto-loader@0.7.8", "@grpc/proto-loader@^0.7.8":
   version "0.7.8"
   resolved "https://registry.yarnpkg.com/@grpc/proto-loader/-/proto-loader-0.7.8.tgz#c050bbeae5f000a1919507f195a1b094e218036e"
   integrity sha512-GU12e2c8dmdXb7XUlOgYWZ2o2i+z9/VeACkxTA/zzAe2IjclC5PnVL0lpgjhrqfpDYHzM8B1TF6pqWegMYAzlA==
@@ -1882,16 +1906,6 @@
     protobufjs "^6.11.3"
     yargs "^16.2.0"
 
-"@grpc/proto-loader@^0.7.8":
-  version "0.7.15"
-  resolved "https://registry.yarnpkg.com/@grpc/proto-loader/-/proto-loader-0.7.15.tgz#4cdfbf35a35461fc843abe8b9e2c0770b5095e60"
-  integrity sha512-tMXdRCfYVixjuFK+Hk0Q1s38gV9zDiDJfWL3h1rv4Qc39oILCu1TRTDt7+fGUI8K4G1Fj125Hx/ru3azECWTyQ==
-  dependencies:
-    lodash.camelcase "^4.3.0"
-    long "^5.0.0"
-    protobufjs "^7.2.5"
-    yargs "^17.7.2"
-
 "@grpc/proto-loader@^0.8.0", "@grpc/proto-loader@^0.8.1":
   version "0.8.1"
   resolved "https://registry.yarnpkg.com/@grpc/proto-loader/-/proto-loader-0.8.1.tgz#5a6b290ccbfb1ae2f6775afb74e9898bd8c5d4e8"
@@ -1907,15 +1921,10 @@
   resolved "https://registry.yarnpkg.com/@ioredis/as-callback/-/as-callback-3.0.0.tgz#b96c9b05e6701e85ec6a5e62fa254071b0aec97f"
   integrity sha512-Kqv1rZ3WbgOrS+hgzJ5xG5WQuhvzzSTRYvNeyPMLOAM78MHSnuKI20JeJGbpuAt//LCuP0vsexZcorqW7kWhJg==
 
-"@ioredis/commands@2.4.0":
+"@ioredis/commands@2.4.0", "@ioredis/commands@^2.0.0":
   version "2.4.0"
   resolved "https://registry.yarnpkg.com/@ioredis/commands/-/commands-2.4.0.tgz#def856bfe7c0ac28ffa7924caf5fc0f125d5fc78"
   integrity sha512-fyu7ZM5RvtsYZ3pz4DFlPqSGB3aoVD9ir0vL6/TLtRo8EMuC7f0Z+qGBskDkUL/gJs5fzelxityZAfNNUCrVrQ==
-
-"@ioredis/commands@^1.4.0":
-  version "1.11.0"
-  resolved "https://registry.yarnpkg.com/@ioredis/commands/-/commands-1.11.0.tgz#b497455db14d564640c58930aed000ba9b03ca94"
-  integrity sha512-tuMmOu6dtyGFv/fzCjtapCJj/zgoHaFsqs3wKsroJSRXtlLmyL/t+B7uaQiavGk1F3WWFQcUqZwk92bpp9jKcA==
 
 "@isaacs/cliui@^8.0.2":
   version "8.0.2"
@@ -2125,15 +2134,10 @@
     "@opentelemetry/core" "3.1.1"
     yaml "^2.8.3"
 
-"@opentelemetry/context-async-hooks@3.1.1":
+"@opentelemetry/context-async-hooks@3.1.1", "@opentelemetry/context-async-hooks@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/context-async-hooks/-/context-async-hooks-3.1.1.tgz#ae99fb3b5866c3ad9668144f019b6ca9f4ba6503"
   integrity sha512-xOosgbes1+6bHPhVnYCd3EihFN8MpafEQwzmxeZ2zKXwWwV4F4780Pb097E326RZjCHTvUkwOYnXOALTfRfHVg==
-
-"@opentelemetry/context-async-hooks@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/context-async-hooks/-/context-async-hooks-3.1.2.tgz#818a27b5f3ada6fcbd1dae9fc170a650f8236ab6"
-  integrity sha512-2TDXgwntFgi+A3/7eu7IBhBuxtyFSKiId+piSBGv6+MYxx1qMMYRslf2iwl8CiT0hOHnzo8XU9WeDI4xOxkgeg==
 
 "@opentelemetry/context-zone-peer-dep@3.1.2":
   version "3.1.2"
@@ -2256,22 +2260,13 @@
     "@opentelemetry/otlp-transformer" "0.301.2"
     "@opentelemetry/sdk-trace" "3.1.1"
 
-"@opentelemetry/exporter-zipkin@3.1.1":
+"@opentelemetry/exporter-zipkin@3.1.1", "@opentelemetry/exporter-zipkin@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/exporter-zipkin/-/exporter-zipkin-3.1.1.tgz#b0449a63ecb6d8a54f8a55917cba0056b3d63ef8"
   integrity sha512-Y0lKFdA3gTh0lA9W+J7AKRvcKnLFfxv4z73WHZNc/LcqwL8XhgGvu0ML/ogN1VvKXNmIB95ipXbI66D3JTKcgQ==
   dependencies:
     "@opentelemetry/core" "3.1.1"
     "@opentelemetry/sdk-trace" "3.1.1"
-    "@opentelemetry/semantic-conventions" "^1.29.0"
-
-"@opentelemetry/exporter-zipkin@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/exporter-zipkin/-/exporter-zipkin-3.1.2.tgz#acd3cfb862c03df91970308e2ff99e0ce5f618ef"
-  integrity sha512-9onISOIb37HaqqbuiUSxH6X4uq82k7L9iY0jmEQQxtVpVjkbDvfa86VtqavdaKUPkY/aii/CUKcqDpHeAObLJQ==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
-    "@opentelemetry/sdk-trace" "3.1.2"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
 "@opentelemetry/instrumentation-amqplib@^0.72.0":
@@ -2661,19 +2656,12 @@
   resolved "https://registry.yarnpkg.com/@opentelemetry/propagator-aws-xray/-/propagator-aws-xray-3.0.0.tgz#7c6415f196e1dad820d0fe58b0cd9ceb2fd0424b"
   integrity sha512-5RHIXJFFPsX2e5Z2lUjcsCOkouW08PuFb9Vfg5l22E0PZ01tapU11wH/gb8RCGckjlvgoc+HrWmYtu/VqI2kAQ==
 
-"@opentelemetry/propagator-b3@3.1.1":
+"@opentelemetry/propagator-b3@3.1.1", "@opentelemetry/propagator-b3@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/propagator-b3/-/propagator-b3-3.1.1.tgz#b1c980088c8d34321f51416381e035cbc078b5ad"
   integrity sha512-UVP+W4yVKP96A8qj90h69Ydp5J21uPABOaYmPLmmhBGrhJksBfZ+gXsHyMEQxsY6PIikaHuoneEpuhe6KAY8QQ==
   dependencies:
     "@opentelemetry/core" "3.1.1"
-
-"@opentelemetry/propagator-b3@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/propagator-b3/-/propagator-b3-3.1.2.tgz#0a22cede5566b71294849ed936a1883cbd733f10"
-  integrity sha512-+D3cxLi3SiBc3PokZ+qiZxW6WI3wm4/UjQRpELmyNmjER4jvtIDO1zsR3mHFRkyC8WuYrpWquYI5mpyRq4/fTw==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
 
 "@opentelemetry/redis-common@^0.39.0":
   version "0.39.0"
@@ -2746,7 +2734,7 @@
   dependencies:
     "@opentelemetry/sdk-trace" "3.1.1"
 
-"@opentelemetry/sdk-logs@3.1.1":
+"@opentelemetry/sdk-logs@3.1.1", "@opentelemetry/sdk-logs@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-logs/-/sdk-logs-3.1.1.tgz#ebd028f718e73b013710686e23e98c506a91a6bf"
   integrity sha512-Z2V826tjNXRaCP7EtaJGzNuk16o8rq8OWnYBS60tfCkGyUv3Eugrz3GIj7AiXb5MAyeeOR2PJ9EC8WjeGeAgbg==
@@ -2755,30 +2743,13 @@
     "@opentelemetry/resources" "3.1.1"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
-"@opentelemetry/sdk-logs@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-logs/-/sdk-logs-3.1.2.tgz#b160122f9a0188ea72eff8220ec6b2a5d9ac51b1"
-  integrity sha512-7v4vYf/zjc/FH42IhkDoc+cEkAGkkH+40TqOwPoA7zmWxYHFTXe4ForjdiI4jHT84SKoeIOhHLOh2HRVMhs2Ug==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
-    "@opentelemetry/resources" "3.1.2"
-    "@opentelemetry/semantic-conventions" "^1.29.0"
-
-"@opentelemetry/sdk-metrics@3.1.1":
+"@opentelemetry/sdk-metrics@3.1.1", "@opentelemetry/sdk-metrics@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-metrics/-/sdk-metrics-3.1.1.tgz#7e0dbcd2b9c69298370216cf8c14328cf1e032f9"
   integrity sha512-QBDkERTMERMxwtH7hHbE6esoo+5Tdb79MtF9lMh1EIFlij39prkSEWlfSD2flUGGv15b0GQ1X2jj/JqG9gQBTw==
   dependencies:
     "@opentelemetry/core" "3.1.1"
     "@opentelemetry/resources" "3.1.1"
-
-"@opentelemetry/sdk-metrics@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-metrics/-/sdk-metrics-3.1.2.tgz#df1d5c9af1869f4e421327726e16101276df652b"
-  integrity sha512-YtvERiB1MNAU3KXe0f5MEW1ShaVZz4avY8ugM0Tp2BQQ1H1MCMLy4cPmCig48mCsArrsxDxKkASZAw+vTHkGxQ==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
-    "@opentelemetry/resources" "3.1.2"
 
 "@opentelemetry/sdk-node@^0.301.0", "@opentelemetry/sdk-node@^0.301.2":
   version "0.301.2"
@@ -2818,7 +2789,7 @@
     "@opentelemetry/resources" "3.1.1"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
-"@opentelemetry/sdk-trace@3.1.2", "@opentelemetry/sdk-trace@^3.1.1":
+"@opentelemetry/sdk-trace@^3.1.1":
   version "3.1.2"
   resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-trace/-/sdk-trace-3.1.2.tgz#d74675be7018c92cd56fac56728bdb705daffa83"
   integrity sha512-zRZ9ECT3aZnBlVW9cuvnHJzs1Vl6nMT3PeeJLzRapCrOJ/Y/MPkkSV0FYu/P3mXSmtf8MSWTxUiwLPppCiJscg==
@@ -3717,16 +3688,7 @@
   dependencies:
     "@types/pg" "*"
 
-"@types/pg@*":
-  version "8.23.1"
-  resolved "https://registry.yarnpkg.com/@types/pg/-/pg-8.23.1.tgz#7e712ce02cf44ad100862127f10f52e9c6b9d227"
-  integrity sha512-fKVHpikPdg4GKks3JuLEhvwSyvwzF23hnabPy6DD8ljVbC7+6J5dQzdv4arV6jqq57djnMgs1HKBxX4P8aBI3A==
-  dependencies:
-    "@types/node" "*"
-    pg-protocol "*"
-    pg-types "^2.2.0"
-
-"@types/pg@8.15.6":
+"@types/pg@*", "@types/pg@8.15.6":
   version "8.15.6"
   resolved "https://registry.yarnpkg.com/@types/pg/-/pg-8.15.6.tgz#4df7590b9ac557cbe5479e0074ec1540cbddad9b"
   integrity sha512-NoaMtzhxOrubeL/7UZuNTrejB4MPAJ0RpxZqXQf2qXuVlTPuG6Y8p4u9dKRaue4yjmC7ZhzVO2/Yyyn25znrPQ==
@@ -4714,15 +4676,10 @@ google-logging-utils@1.1.3:
   resolved "https://registry.yarnpkg.com/google-logging-utils/-/google-logging-utils-1.1.3.tgz#17b71f1f95d266d2ddd356b8f00178433f041b17"
   integrity sha512-eAmLkjDjAFCVXg7A1unxHsLf961m6y17QFqXqAXGj/gVkKFrEICfStRfwUlGNfeCEjNRa32JEWOUTlYXPyyKvA==
 
-google-protobuf@3.21.2:
+google-protobuf@3.21.2, google-protobuf@^3.12.2, google-protobuf@^3.15.1:
   version "3.21.2"
   resolved "https://registry.yarnpkg.com/google-protobuf/-/google-protobuf-3.21.2.tgz#4580a2bea8bbb291ee579d1fefb14d6fa3070ea4"
   integrity sha512-3MSOYFO5U9mPGikIYCzK0SaThypfGgS6bHqrUGXG3DPHCrb+txNqeEcns1W0lkGfk0rCyNXm7xB9rMxnCiZOoA==
-
-google-protobuf@^3.12.2, google-protobuf@^3.15.1:
-  version "3.21.4"
-  resolved "https://registry.yarnpkg.com/google-protobuf/-/google-protobuf-3.21.4.tgz#2f933e8b6e5e9f8edde66b7be0024b68f77da6c9"
-  integrity sha512-MnG7N936zcKTco4Jd2PX2U96Kf9PxygAPKBug+74LHzmHXmceN16MmRcdgZv+DGef/S9YvQAfRsNCn4cjf9yyQ==
 
 gopd@^1.2.0:
   version "1.2.0"
@@ -4926,21 +4883,21 @@ inherits@2:
   resolved "https://registry.yarnpkg.com/inherits/-/inherits-2.0.4.tgz#0fa2c64f932917c3433a0ded55363aae37416b7c"
   integrity sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==
 
-ioredis-mock@^8.13.1:
-  version "8.13.1"
-  resolved "https://registry.yarnpkg.com/ioredis-mock/-/ioredis-mock-8.13.1.tgz#e6fda81978dbc80a4880ffa46246e82b7b0ed7f6"
-  integrity sha512-Wsi50AU+cMiI32nAgfwpUaJVBtb4iQdVsOHl9M6R3tePCO/8vGsToCVIG82XWAxN4Se55TZoOzVseu+QngFLyw==
+ioredis-mock@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/ioredis-mock/-/ioredis-mock-9.0.0.tgz#a39bea89a75bcf1d59464dd1f5839ac26a111e49"
+  integrity sha512-EAc931gb4vwhj5wCpduCHLkswPRfFIWsEUEgeTyAdQ3ER7rfcR3Tq3KlrSzz4iafDPTgv3KU9F/jJyqjzza0fg==
   dependencies:
     "@ioredis/as-callback" "^3.0.0"
-    "@ioredis/commands" "^1.4.0"
+    "@ioredis/commands" "^2.0.0"
     fengari "^0.1.4"
     fengari-interop "^0.1.3"
     semver "^7.7.2"
 
-ioredis@^6.0.0:
-  version "6.1.1"
-  resolved "https://registry.yarnpkg.com/ioredis/-/ioredis-6.1.1.tgz#51031d821d8848dd49f2cdcd8cc4da5c1a064663"
-  integrity sha512-aLLXoW/hhTysX3B2DFhVRZSaJ2J58xWDh7Z96Eyvph8sYQI7TBTzQ2emR7dqdHO+2+JpfVJut5zaXHYFJQRhVQ==
+ioredis@^6.1.1:
+  version "6.2.0"
+  resolved "https://registry.yarnpkg.com/ioredis/-/ioredis-6.2.0.tgz#50862664c7532e7f4a1d2c9768785152884098ec"
+  integrity sha512-83CkI1bvtxX/Cw02kXUpLe4vrc5UX1N4q3iQawwXTiM2/+G0zSzkvUrTxn8fW4dCuWe5yDOd/HoYfmGLtk4Nfg==
   dependencies:
     "@ioredis/commands" "2.4.0"
     debug "4.4.3"
@@ -5033,10 +4990,10 @@ js-tokens@^10.0.0:
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-10.0.2.tgz#6fcfc1d2ebba2227445f591ed95f6b056185ac37"
   integrity sha512-DXL98F5NsFBwDz7kcb4UUlrg9ePDgBCPjK4inUYi5gahxsTrKNW8Oh6F3WAuh7hntbP41EL/DkUYccRsDfLQLQ==
 
-js-yaml@^5.2.3:
-  version "5.5.1"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.5.1.tgz#41c7c07077b500d5ed5cfd6da6f0a61d47f60666"
-  integrity sha512-yGfcrUmqLe9gF2XWYmoS05HHltnn8w+OW/F7EYBUXXTnqTRjOcliEcSQ/K4joI5ioKhwkAemxHAnxMNuwT5JLg==
+js-yaml@^5.6.0:
+  version "5.6.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.0.tgz#e17aa1605da9959a9e04b758a721eaeae2730c15"
+  integrity sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==
   dependencies:
     argparse "^3.0.3"
 
@@ -5052,16 +5009,16 @@ json-bigint@^1.0.0:
   dependencies:
     bignumber.js "^9.0.0"
 
-json-machete@^0.98.0:
-  version "0.98.0"
-  resolved "https://registry.yarnpkg.com/json-machete/-/json-machete-0.98.0.tgz#4f222ff8d408056f1ba510380dad408c6b6005fe"
-  integrity sha512-elUGy9KYXF0g2IYU/gBGMIp/hXZ4QwzXHyYzz3hT2yq7m2dgEK9dHDh/oecZ4BgeIN7VAT3KVY5LcnPPrUUJ7A==
+json-machete@^0.98.0, json-machete@^0.98.1:
+  version "0.98.1"
+  resolved "https://registry.yarnpkg.com/json-machete/-/json-machete-0.98.1.tgz#2ccaa6cc603f0fa8333ffd7c9a79f6b2103c0e81"
+  integrity sha512-T/xEVUWipmPanuh+9uTGrh1S4omapocrz/uzuF0BGlhrc1LUNgXwFqNLHwT/hKpDy4GdbpxY/IRZGZ76Kc7J8A==
   dependencies:
     "@json-schema-tools/meta-schema" "^1.8.3"
     cross-inspect "^1.0.1"
     json-pointer "^0.6.2"
     to-json-schema "^0.2.5"
-    tslib "^2.4.0"
+    tslib "^2.9.1"
     url-join "^6.0.0"
 
 json-pointer@^0.6.2:
@@ -5612,7 +5569,7 @@ protobufjs@^6.11.3:
     "@types/node" ">=13.7.0"
     long "^4.0.0"
 
-protobufjs@^7.2.4, protobufjs@^7.2.5, protobufjs@^7.5.5:
+protobufjs@^7.2.4, protobufjs@^7.5.5:
   version "7.6.6"
   resolved "https://registry.yarnpkg.com/protobufjs/-/protobufjs-7.6.6.tgz#7a3923e8e32b0ee2ff689f8eed6e455c090ac67e"
   integrity sha512-dYDWdjSl5RNb7SgPxGQcRU+GtvP7s2fpkrY0r432PcOIaZ0/rBcxEZnQN67iJhFuQiVw754JDoPruPCNdGsbjg==
@@ -5636,10 +5593,10 @@ protobufjs@^8.8.1:
   dependencies:
     long "^5.3.2"
 
-qs@^6.11.2, qs@^6.17.1:
-  version "6.17.1"
-  resolved "https://registry.yarnpkg.com/qs/-/qs-6.17.1.tgz#43ac71d29ca0e9d0eed16a218e35b6cde5628e81"
-  integrity sha512-jd3COkaKVgGUW+ZHyEHCG9bH7RoaaiWuMgzsIBjUMVjLAaWGWpoUAVwljVvBHxRu/2qEHnadLGZrkutYUBPQJA==
+qs@^6.11.2, qs@^6.17.1, qs@^6.17.2:
+  version "6.17.2"
+  resolved "https://registry.yarnpkg.com/qs/-/qs-6.17.2.tgz#f244a87940535edcae6881abb023aa196d1faa2f"
+  integrity sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==
   dependencies:
     es-define-property "^1.0.1"
     side-channel "^1.1.1"
