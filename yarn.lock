@@ -2620,7 +2620,7 @@
     "@opentelemetry/core" "3.1.1"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
-"@opentelemetry/resources@3.1.2", "@opentelemetry/resources@^3.0.0", "@opentelemetry/resources@^3.1.1":
+"@opentelemetry/resources@^3.0.0", "@opentelemetry/resources@^3.1.1":
   version "3.1.2"
   resolved "https://registry.yarnpkg.com/@opentelemetry/resources/-/resources-3.1.2.tgz#95a6a6252f857187801d99d5ff22f87a43cf9163"
   integrity sha512-/ac9vd4ociBgZmFSJp/p6E5FR3FAf2/q0wHpybVZnw7o6Xm4HVNh83HUxvq8LzDftqREtMO8bkyl3bou6Hayiw==
@@ -2681,22 +2681,13 @@
     "@opentelemetry/sdk-trace" "3.1.1"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
-"@opentelemetry/sdk-trace@3.1.1":
+"@opentelemetry/sdk-trace@3.1.1", "@opentelemetry/sdk-trace@^3.1.1":
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-trace/-/sdk-trace-3.1.1.tgz#e68db7281fddb0c81c0ed149d7ad9fdeea58db9f"
   integrity sha512-DJZXZJu1H3kek9Kh9SqJ46yN3faiNiabnqkEtl9eVnBvs4KuK+ynmk9jOyB0NfWAXWGZlTivCf46uwiXyr2PGA==
   dependencies:
     "@opentelemetry/core" "3.1.1"
     "@opentelemetry/resources" "3.1.1"
-    "@opentelemetry/semantic-conventions" "^1.29.0"
-
-"@opentelemetry/sdk-trace@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-trace/-/sdk-trace-3.1.2.tgz#d74675be7018c92cd56fac56728bdb705daffa83"
-  integrity sha512-zRZ9ECT3aZnBlVW9cuvnHJzs1Vl6nMT3PeeJLzRapCrOJ/Y/MPkkSV0FYu/P3mXSmtf8MSWTxUiwLPppCiJscg==
-  dependencies:
-    "@opentelemetry/core" "3.1.2"
-    "@opentelemetry/resources" "3.1.2"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
 "@opentelemetry/semantic-conventions@^1.24.0", "@opentelemetry/semantic-conventions@^1.27.0", "@opentelemetry/semantic-conventions@^1.29.0", "@opentelemetry/semantic-conventions@^1.30.0", "@opentelemetry/semantic-conventions@^1.33.0", "@opentelemetry/semantic-conventions@^1.33.1", "@opentelemetry/semantic-conventions@^1.34.0", "@opentelemetry/semantic-conventions@^1.36.0", "@opentelemetry/semantic-conventions@^1.37.0", "@opentelemetry/semantic-conventions@^1.41.1", "@opentelemetry/semantic-conventions@^1.45.0":
@@ -3768,10 +3759,10 @@
     "@whatwg-node/cookie-store" "^0.3.0"
     tslib "^2.6.3"
 
-"@whatwg-node/server@^0.13.3":
-  version "0.13.3"
-  resolved "https://registry.yarnpkg.com/@whatwg-node/server/-/server-0.13.3.tgz#e91108065138fe1b3bec671a282de932259489cd"
-  integrity sha512-Q5rweDuJ+ExmykRqnAFXv+V/hC6Rk4lQUsgaiYdmxrxBJqAv6isQtq7GgQyzbcS2VL09Ab4hwHyg8yI7QYrM3Q==
+"@whatwg-node/server@^0.13.3", "@whatwg-node/server@^0.13.4":
+  version "0.13.4"
+  resolved "https://registry.yarnpkg.com/@whatwg-node/server/-/server-0.13.4.tgz#cee332ba70375fd4f63c5c87ee5134992327558b"
+  integrity sha512-/2+u5Sh4rO3HDUbDlnEDuMGUqh2SZENk+h9KYj0cbeNI5RZvKYb3XRvFBr6b/MHCGPiMuwXZdxz404tdMGIeew==
   dependencies:
     "@envelop/instrumentation" "^2.0.0"
     "@whatwg-node/disposablestack" "^0.1.0"
@@ -4541,10 +4532,10 @@ graphql-ws@^6.4.3:
   resolved "https://registry.yarnpkg.com/graphql-ws/-/graphql-ws-6.5.0.tgz#073859f51f8ec2b168f029352ad4e57f646b9e55"
   integrity sha512-VfRzD/1Nq2cw36V/N/ZTDh8htDCiz68fNTqCCEFeC98yox2BoCUePL4LjtXHSh/MwHeKyg9enm5N7V4zfZ4FQg==
 
-graphql-yoga@6.2.0, graphql-yoga@^6.1.1, graphql-yoga@^6.2.0:
-  version "6.2.0"
-  resolved "https://registry.yarnpkg.com/graphql-yoga/-/graphql-yoga-6.2.0.tgz#74536507ef9da37b5e4479e33c6c0a2a52f436ff"
-  integrity sha512-JDMY7nMB2qzFcdU+dRMMaMRjl9leYoIqR31R4KJrYSQYKTuHYWZBbSCrdYuQ+fehBuoorRGxZGrv81iqFZZUzA==
+graphql-yoga@6.2.1, graphql-yoga@^6.1.1, graphql-yoga@^6.2.0:
+  version "6.2.1"
+  resolved "https://registry.yarnpkg.com/graphql-yoga/-/graphql-yoga-6.2.1.tgz#f7b0a16939fdd66f5c684826d3ca8982d0cfb59c"
+  integrity sha512-fmLjfa+5CITfA92VV2brJqZVMJz5yxa4pPQO+E5RAFPqtmq6Ll9Yu2TbwdtkYEx3W5AWS+2cVoQXKDma9i2qzQ==
   dependencies:
     "@envelop/core" "^6.0.2"
     "@envelop/instrumentation" "^2.0.1"
@@ -4555,7 +4546,7 @@ graphql-yoga@6.2.0, graphql-yoga@^6.1.1, graphql-yoga@^6.2.0:
     "@graphql-yoga/subscription" "^6.0.0"
     "@whatwg-node/fetch" "^0.12.0"
     "@whatwg-node/promise-helpers" "^2.0.2"
-    "@whatwg-node/server" "^0.13.3"
+    "@whatwg-node/server" "^0.13.4"
     lru-cache "^10.0.0"
     tslib "^2.8.1"
 
