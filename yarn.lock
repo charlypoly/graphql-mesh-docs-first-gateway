@@ -847,9 +847,7 @@
     tslib "^2.9.1"
 
 "@graphql-hive/gateway@^3.2.0":
-  version "3.2.0"
-  resolved "https://registry.yarnpkg.com/@graphql-hive/gateway/-/gateway-3.2.0.tgz#c9cd25f48c0ba159df247ac7ffa5709268509519"
-  integrity sha512-givwANL1BrFm6zILnEZNv2EBHnVL2EUUlKEmNZM4OYzhqvxTzXBJVQOHOGqSWj6edbkTvLYMQHpgnOsi8faz2A==
+  version "3.5.0"
   dependencies:
     "@commander-js/extra-typings" "^15.1.0"
     "@envelop/core" "^6.0.2"
